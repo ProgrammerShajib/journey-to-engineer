@@ -1,0 +1,2012 @@
+.
+./01_C-Programming
+./01_C-Programming/Final_Exam
+./01_C-Programming/Final_Exam/.cph
+./01_C-Programming/Final_Exam/.cph/.Difference_Array.c_a8e078b598820443a094550f90f5874a.prob
+./01_C-Programming/Final_Exam/.cph/.Find_the_Missing_Number.c_8e01710c5d6763468e5229adcf3c4615.prob
+./01_C-Programming/Final_Exam/.cph/.Jadu_Matrix.c_57e42a822f725f2f69c404577d79695d.prob
+./01_C-Programming/Final_Exam/.cph/.Magical_Tree.c_b7ea4500b949d0ef4ac5c3d5095a96b9.prob
+./01_C-Programming/Final_Exam/.cph/.Matrix_Again.c_b7f684b1540f036c32d63bae2a365670.prob
+./01_C-Programming/Final_Exam/Difference_Array.c
+./01_C-Programming/Final_Exam/Find_the_Missing_Number.c
+./01_C-Programming/Final_Exam/Jadu_Matrix.c
+./01_C-Programming/Final_Exam/Magical_Tree.c
+./01_C-Programming/Final_Exam/Matrix_Again.c
+./01_C-Programming/Week_1
+./01_C-Programming/Week_1/Module1
+./01_C-Programming/Week_1/Module2
+./01_C-Programming/Week_1/Module2/arithmetic.c
+./01_C-Programming/Week_1/Module2/arithmetic.exe
+./01_C-Programming/Week_1/Module2/arithmeticall.c
+./01_C-Programming/Week_1/Module2/arithmeticall.exe
+./01_C-Programming/Week_1/Module2/if_else.c
+./01_C-Programming/Week_1/Module2/if_else.exe
+./01_C-Programming/Week_1/Module2/if_else_ladder.c
+./01_C-Programming/Week_1/Module2/if_else_ladder.exe
+./01_C-Programming/Week_1/Module2/input.txt
+./01_C-Programming/Week_1/Module2/output.txt
+./01_C-Programming/Week_1/module3
+./01_C-Programming/Week_1/module3/.vscode
+./01_C-Programming/Week_1/module3/break.c
+./01_C-Programming/Week_1/module3/break.exe
+./01_C-Programming/Week_1/module3/continue.c
+./01_C-Programming/Week_1/module3/continue.exe
+./01_C-Programming/Week_1/module3/do_while_loop.c
+./01_C-Programming/Week_1/module3/do_while_loop.exe
+./01_C-Programming/Week_1/module3/for_loop.c
+./01_C-Programming/Week_1/module3/for_loop.exe
+./01_C-Programming/Week_1/module3/input.txt
+./01_C-Programming/Week_1/module3/loop_condition.c
+./01_C-Programming/Week_1/module3/loop_condition.exe
+./01_C-Programming/Week_1/module3/output
+./01_C-Programming/Week_1/module3/output.txt
+./01_C-Programming/Week_1/module3/while.c
+./01_C-Programming/Week_1/module3/while.exe
+./01_C-Programming/Week_2
+./01_C-Programming/Week_2/Assignment
+./01_C-Programming/Week_2/Assignment/.cph
+./01_C-Programming/Week_2/Assignment/Is_It_a_Challenge.c
+./01_C-Programming/Week_2/Assignment/Reverse_and_Odd.c
+./01_C-Programming/Week_2/Assignment/Say_It.c
+./01_C-Programming/Week_2/Assignment/Sum_Sum.c
+./01_C-Programming/Week_2/Assignment/Update_and_Print.c
+./01_C-Programming/Week_2/Module_5
+./01_C-Programming/Week_2/Module_5/.vscode
+./01_C-Programming/Week_2/Module_5/build
+./01_C-Programming/Week_2/Module_5/char.c
+./01_C-Programming/Week_2/Module_5/char.exe
+./01_C-Programming/Week_2/Module_5/Coordinates_of_a_Point.c
+./01_C-Programming/Week_2/Module_5/Coordinates_of_a_Point.exe
+./01_C-Programming/Week_2/Module_5/Difference.c
+./01_C-Programming/Week_2/Module_5/Difference.exe
+./01_C-Programming/Week_2/Module_5/digits_or_letter.c
+./01_C-Programming/Week_2/Module_5/digits_or_letter.exe
+./01_C-Programming/Week_2/Module_5/First_digit.c
+./01_C-Programming/Week_2/Module_5/First_digit.exe
+./01_C-Programming/Week_2/Module_5/input.txt
+./01_C-Programming/Week_2/Module_5/J.Multiples.c
+./01_C-Programming/Week_2/Module_5/J.Multiples.exe
+./01_C-Programming/Week_2/Module_5/max_min.c
+./01_C-Programming/Week_2/Module_5/max_min.exe
+./01_C-Programming/Week_2/Module_5/output
+./01_C-Programming/Week_2/Module_5/output.txt
+./01_C-Programming/Week_2/Module_5/Simple_Calculator.c
+./01_C-Programming/Week_2/Module_5/Simple_Calculator.exe
+./01_C-Programming/Week_2/Module_5/Wellcome_for_you_with_condition.c
+./01_C-Programming/Week_2/Module_5/Wellcome_for_you_with_condition.exe
+./01_C-Programming/Week_2/Module_6
+./01_C-Programming/Week_2/Module_6/.cph
+./01_C-Programming/Week_2/Module_6/.vscode
+./01_C-Programming/Week_2/Module_6/B_Even_Numbers.c
+./01_C-Programming/Week_2/Module_6/C_Even_Odd_Positive_and_Negative.c
+./01_C-Programming/Week_2/Module_6/D_Fixed_Password.c
+./01_C-Programming/Week_2/Module_6/E_Max.c
+./01_C-Programming/Week_2/Module_6/F_Multiplication_table.c
+./01_C-Programming/Week_2/Module_6/input.txt
+./01_C-Programming/Week_2/Module_6/output.txt
+./01_C-Programming/Week_2/Module_6/pre_post_increment.c
+./01_C-Programming/Week_2/Module_6/Q_Digits.c
+./01_C-Programming/Week_2/Module_6/test.c
+./01_C-Programming/Week_2/Module_6/test.exe
+./01_C-Programming/Week_2/Practice
+./01_C-Programming/Week_2/Practice/.cph
+./01_C-Programming/Week_2/Practice/C_Next_Alphabet.c
+./01_C-Programming/Week_2/Practice/D_Ali_Baba_and_Puzzles.c
+./01_C-Programming/Week_2/Practice/input.txt
+./01_C-Programming/Week_2/Practice/I_Lucky_Numbers.c
+./01_C-Programming/Week_2/Practice/K_Divisors.c
+./01_C-Programming/Week_2/Practice/output.txt
+./01_C-Programming/Week_2/Practice/Patern1.c
+./01_C-Programming/Week_2/Practice/Patern1.exe
+./01_C-Programming/Week_2/Practice/Pattern2.c
+./01_C-Programming/Week_2/Practice/Pattern2.exe
+./01_C-Programming/Week_2/Practice/Pattern3.c
+./01_C-Programming/Week_2/Practice/Pattern3.exe
+./01_C-Programming/Week_2/Practice7.5
+./01_C-Programming/Week_2/Practice7.5/.cph
+./01_C-Programming/Week_2/Practice7.5/A_Summation.c
+./01_C-Programming/Week_2/Practice7.5/B_Searching.c
+./01_C-Programming/Week_2/Practice7.5/C_Replacement.c
+./01_C-Programming/Week_2/Practice7.5/D_Positions_in_array.c
+./01_C-Programming/Week_2/Practice7.5/E_Lowest_Number.c
+./01_C-Programming/Week_2/Practice7.5/F_Reversing.c
+./01_C-Programming/Week_2/Practice7.5/G_Palindrome_Array.c
+./01_C-Programming/Week_2/Practice7.5/H_Sorting.c
+./01_C-Programming/Week_3
+./01_C-Programming/Week_3/Extra_Problem
+./01_C-Programming/Week_3/Extra_Problem/.cph
+./01_C-Programming/Week_3/Extra_Problem/F_Reversing.c
+./01_C-Programming/Week_3/Extra_Problem/G_Palindrome_Array.c
+./01_C-Programming/Week_3/Extra_Problem/I_Smallest_Pair.c
+./01_C-Programming/Week_3/Extra_Problem/M_Replace_MinMax.c
+./01_C-Programming/Week_3/Midterm_exam
+./01_C-Programming/Week_3/Midterm_exam/.cph
+./01_C-Programming/Week_3/Midterm_exam/Count_Me_1.c
+./01_C-Programming/Week_3/Midterm_exam/Count_Me_1.exe
+./01_C-Programming/Week_3/Midterm_exam/Count_Me_2.c
+./01_C-Programming/Week_3/Midterm_exam/Count_Me_3.c
+./01_C-Programming/Week_3/Midterm_exam/Count_Me_4.c
+./01_C-Programming/Week_3/Midterm_exam/Farmers.c
+./01_C-Programming/Week_3/Midterm_exam/output.txt
+./01_C-Programming/Week_3/Module_10
+./01_C-Programming/Week_3/Module_10/.cph
+./01_C-Programming/Week_3/Module_10/B_Let_s_use_Getline.c
+./01_C-Programming/Week_3/Module_10/E_Count.c
+./01_C-Programming/Week_3/Module_10/output.txt
+./01_C-Programming/Week_3/Module_10/string_concat.c
+./01_C-Programming/Week_3/Module_10/string_concat.exe
+./01_C-Programming/Week_3/Module_10/string_copy.c
+./01_C-Programming/Week_3/Module_10/test.c
+./01_C-Programming/Week_3/Module_11
+./01_C-Programming/Week_3/Module_11/compare.c
+./01_C-Programming/Week_3/Module_11/compare.exe
+./01_C-Programming/Week_3/Module_11/compare_library.c
+./01_C-Programming/Week_3/Module_11/compare_library.exe
+./01_C-Programming/Week_3/Module_11/concat_library.c
+./01_C-Programming/Week_3/Module_11/concat_library.exe
+./01_C-Programming/Week_3/Module_11/input.txt
+./01_C-Programming/Week_3/Module_11/output.txt
+./01_C-Programming/Week_3/Module_11/string_contcat.c
+./01_C-Programming/Week_3/Module_11.5
+./01_C-Programming/Week_3/Module_11.5/frequency_array.c
+./01_C-Programming/Week_3/Module_11.5/frequency_array.exe
+./01_C-Programming/Week_3/Module_11.5/frequency_arry1.c
+./01_C-Programming/Week_3/Module_11.5/frequency_arry1.exe
+./01_C-Programming/Week_3/Module_11.5/input.txt
+./01_C-Programming/Week_3/Module_11.5/output.txt
+./01_C-Programming/Week_3/Module_9
+./01_C-Programming/Week_3/Module_9/delete.c
+./01_C-Programming/Week_3/Module_9/delete.exe
+./01_C-Programming/Week_3/Module_9/input.txt
+./01_C-Programming/Week_3/Module_9/insert.c
+./01_C-Programming/Week_3/Module_9/insert.exe
+./01_C-Programming/Week_3/Module_9/output
+./01_C-Programming/Week_3/Module_9/output.txt
+./01_C-Programming/Week_3/Practiced_Day_1
+./01_C-Programming/Week_3/Practiced_Day_1/.cph
+./01_C-Programming/Week_3/Practiced_Day_1/D_Strings.c
+./01_C-Programming/Week_3/Practiced_Day_1/F_Reversing.c
+./01_C-Programming/Week_3/Practiced_Day_1/F_Way_Too_Long_Words.c
+./01_C-Programming/Week_3/Practiced_Day_1/G_Conversion.c
+./01_C-Programming/Week_3/Practiced_Day_1/G_Palindrome_Array.c
+./01_C-Programming/Week_3/Practiced_Day_1/I_Palindrome.c
+./01_C-Programming/Week_3/Practiced_Day_1/String_copy.c
+./01_C-Programming/Week_4
+./01_C-Programming/Week_4/Assignment
+./01_C-Programming/Week_4/Assignment/.cph
+./01_C-Programming/Week_4/Assignment/Count_Before_One.c
+./01_C-Programming/Week_4/Assignment/Even_and_Odd.c
+./01_C-Programming/Week_4/Assignment/hi.c
+./01_C-Programming/Week_4/Assignment/Is_Palindrome.c
+./01_C-Programming/Week_4/Assignment/output.txt
+./01_C-Programming/Week_4/Assignment/Pattern.c
+./01_C-Programming/Week_4/Assignment/Pattern.exe
+./01_C-Programming/Week_4/Assignment/Pattern_2.c
+./01_C-Programming/Week_4/Module_13_Pattern
+./01_C-Programming/Week_4/Module_13_Pattern/input.txt
+./01_C-Programming/Week_4/Module_13_Pattern/output.txt
+./01_C-Programming/Week_4/Module_13_Pattern/Pattern_1.c
+./01_C-Programming/Week_4/Module_13_Pattern/Pattern_1.exe
+./01_C-Programming/Week_4/Module_13_Pattern/Pyramid.c
+./01_C-Programming/Week_4/Module_13_Pattern/Pyramid.exe
+./01_C-Programming/Week_4/Module_13_Pattern/Pyramid2.c
+./01_C-Programming/Week_4/Module_13_Pattern/Pyramid2.exe
+./01_C-Programming/Week_4/Module_13_Pattern/quize.c
+./01_C-Programming/Week_4/Module_13_Pattern/quize.exe
+./01_C-Programming/Week_4/Module_13_Pattern/Selection_sort.c
+./01_C-Programming/Week_4/Module_13_Pattern/Selection_sort.exe
+./01_C-Programming/Week_4/Module_13_Pattern/sum_of_two_value.c
+./01_C-Programming/Week_4/Module_13_Pattern/sum_of_two_value.exe
+./01_C-Programming/Week_4/Module_14_Function
+./01_C-Programming/Week_4/Module_14_Function/input.txt
+./01_C-Programming/Week_4/Module_14_Function/math_function.c
+./01_C-Programming/Week_4/Module_14_Function/math_function.exe
+./01_C-Programming/Week_4/Module_14_Function/no_return+no_parameter.c
+./01_C-Programming/Week_4/Module_14_Function/no_return+no_parameter.exe
+./01_C-Programming/Week_4/Module_14_Function/no_return+parameter.c
+./01_C-Programming/Week_4/Module_14_Function/no_return+parameter.exe
+./01_C-Programming/Week_4/Module_14_Function/output.txt
+./01_C-Programming/Week_4/Module_14_Function/return+no_parameter_function.c
+./01_C-Programming/Week_4/Module_14_Function/return+no_parameter_function.exe
+./01_C-Programming/Week_4/Module_14_Function/return+parameter_function.c
+./01_C-Programming/Week_4/Module_14_Function/return+parameter_function.exe
+./01_C-Programming/Week_4/Module_15_Pointer
+./01_C-Programming/Week_4/Module_15_Pointer/function_with_array.c
+./01_C-Programming/Week_4/Module_15_Pointer/function_with_array.exe
+./01_C-Programming/Week_4/Module_15_Pointer/input.txt
+./01_C-Programming/Week_4/Module_15_Pointer/output.txt
+./01_C-Programming/Week_4/Module_15_Pointer/Pass_by_Reference.c
+./01_C-Programming/Week_4/Module_15_Pointer/Pass_by_Reference.exe
+./01_C-Programming/Week_4/Module_15_Pointer/Pass_by_Value.c
+./01_C-Programming/Week_4/Module_15_Pointer/Pass_by_Value.exe
+./01_C-Programming/Week_4/Module_15_Pointer/Pointer.c
+./01_C-Programming/Week_4/Module_15_Pointer/Pointer.exe
+./01_C-Programming/Week_4/Module_15_Pointer/Pointer_in_Array.c
+./01_C-Programming/Week_4/Module_15_Pointer/Pointer_in_Array.exe
+./01_C-Programming/Week_4/Module_17_Recursion
+./01_C-Programming/Week_4/Module_17_Recursion/call_Stack.c
+./01_C-Programming/Week_4/Module_17_Recursion/call_Stack.exe
+./01_C-Programming/Week_4/Module_17_Recursion/input.txt
+./01_C-Programming/Week_4/Module_17_Recursion/output.txt
+./01_C-Programming/Week_4/Module_17_Recursion/Recursion.c
+./01_C-Programming/Week_4/Module_17_Recursion/Recursion.exe
+./01_C-Programming/Week_4/Module_17_Recursion/Recursion1.c
+./01_C-Programming/Week_4/Module_17_Recursion/Recursion1.exe
+./01_C-Programming/Week_4/Module_17_Recursion/Recursion2.c
+./01_C-Programming/Week_4/Module_17_Recursion/Recursion2.exe
+./01_C-Programming/Week_4/Module_18_2D_Array
+./01_C-Programming/Week_4/Module_18_2D_Array/.cph
+./01_C-Programming/Week_4/Module_18_2D_Array/2D_array.c
+./01_C-Programming/Week_4/Module_18_2D_Array/2D_array.exe
+./01_C-Programming/Week_4/Module_18_2D_Array/input.txt
+./01_C-Programming/Week_4/Module_18_2D_Array/output.txt
+./01_C-Programming/Week_4/Module_18_2D_Array/Primary_Diagonal_Matrix.c
+./01_C-Programming/Week_4/Module_18_2D_Array/Primary_Diagonal_Matrix.exe
+./01_C-Programming/Week_4/Module_18_2D_Array/Row_Column_Square_matrix.c
+./01_C-Programming/Week_4/Module_18_2D_Array/Row_Column_Square_matrix.exe
+./01_C-Programming/Week_4/Module_18_2D_Array/Scaler_Matrix.c
+./01_C-Programming/Week_4/Module_18_2D_Array/Scaler_Matrix.exe
+./01_C-Programming/Week_4/Module_18_2D_Array/Secondary_Diagonal_Matrix.c
+./01_C-Programming/Week_4/Module_18_2D_Array/Secondary_Diagonal_Matrix.exe
+./01_C-Programming/Week_4/Module_18_2D_Array/S_Search_In_Matrix.c
+./01_C-Programming/Week_4/Module_18_2D_Array/T_Matrix.c
+./01_C-Programming/Week_4/Module_18_2D_Array/T_Matrix.exe
+./01_C-Programming/Week_4/Module_18_2D_Array/Unit_Matrix.c
+./01_C-Programming/Week_4/Module_18_2D_Array/Unit_Matrix.exe
+./01_C-Programming/Week_4/Module_18_2D_Array/Zero_Matrix.c
+./01_C-Programming/Week_4/Module_18_2D_Array/Zero_Matrix.exe
+./01_C-Programming/Week_4/Practice
+./01_C-Programming/Week_4/Practice/.cph
+./01_C-Programming/Week_4/Practice/H_Sorting.c
+./01_C-Programming/Week_4/Practice/output.txt
+./01_C-Programming/Week_4/Practice/P_Shape_1.c
+./01_C-Programming/Week_4/Practice/T_Shape_2.c
+./01_C-Programming/Week_4/Practice/W_Shape_3.c
+./01_C-Programming/Week_4/Practice_2D_Array
+./01_C-Programming/Week_4/Practice_2D_Array/.cph
+./01_C-Programming/Week_4/Practice_2D_Array/B_Memo_and_Momo.c
+./01_C-Programming/Week_4/Practice_2D_Array/B_Watermelon.c
+./01_C-Programming/Week_4/Practice_2D_Array/C_Choose_Elements.c
+./01_C-Programming/Week_4/Practice_2D_Array/D_Print_Digits_using_Recursion.c
+./01_C-Programming/Week_4/Practice_2D_Array/I_Count_Vowels.c
+./01_C-Programming/Week_4/Practice_2D_Array/J_Factorial.c
+./01_C-Programming/Week_4/Practice_2D_Array/J_Lucky_Array.c
+./01_C-Programming/Week_4/Practice_2D_Array/J_Lucky_Division.c
+./01_C-Programming/Week_4/Practice_2D_Array/K_Max_Number.c
+./01_C-Programming/Week_4/Practice_2D_Array/L_Summation.c
+./01_C-Programming/Week_4/Practice_2D_Array/N_Shift_Zeros.c
+./01_C-Programming/Week_4/Practice_2D_Array/P_Log_2.c
+./01_C-Programming/Week_4/Practice_2D_Array/W_Mirror_Array.c
+./01_C-Programming/Week_4/Practice_Recursion
+./01_C-Programming/Week_4/Practice_Recursion/.cph
+./01_C-Programming/Week_4/Practice_Recursion/A_Print_Recursion.c
+./01_C-Programming/Week_4/Practice_Recursion/B_Print_from_1_to_N.c
+./01_C-Programming/Week_4/Practice_Recursion/C_Print_from_N_to_1.c
+./01_C-Programming/Week_4/Practice_Recursion/F_Print_Even_Indices.c
+./02_CPP
+./02_CPP/Conceptual_Session_01
+./02_CPP/Conceptual_Session_01/.cph
+./02_CPP/Conceptual_Session_01/.cph/.Dynamic_array.cpp_29dd27c107be33885fa91369d81ac74c.prob
+./02_CPP/Conceptual_Session_01/.cph/.pointer.cpp_43ec6e09e13cce211f70c043c9cd0f49.prob
+./02_CPP/Conceptual_Session_01/.cph/.pointer_Array.cpp_b1aa51a3ae3f6a6a89e64ff93d8087a1.prob
+./02_CPP/Conceptual_Session_01/Dynamic_array.cpp
+./02_CPP/Conceptual_Session_01/pointer.cpp
+./02_CPP/Conceptual_Session_01/pointer_Array.cpp
+./02_CPP/Final
+./02_CPP/Final/.cph
+./02_CPP/Final/.cph/.Find_Jessica.cpp_c8c2e9334d776c40a0bc98828a27242f.prob
+./02_CPP/Final/.cph/.Replace.cpp_f9c108b5058fa29498e8ab64755d10e7.prob
+./02_CPP/Final/.cph/.Replace_Word.cpp_c61a3baf0b8bb0b677f39b3c22f452a2.prob
+./02_CPP/Final/.cph/.Reverse_It.cpp_9e6d45b1037982e9b89b85530a263809.prob
+./02_CPP/Final/.cph/.Sort_It.cpp_41f3cad179672ba63bde4a831914fa89.prob
+./02_CPP/Final/.cph/.Sort_It_Again.cpp_ae4f6572d7c33d637dd051511ca66c41.prob
+./02_CPP/Final/Find_Jessica.cpp
+./02_CPP/Final/Replace.cpp
+./02_CPP/Final/Replace_Word.cpp
+./02_CPP/Final/Reverse_It.cpp
+./02_CPP/Final/Sort_It.cpp
+./02_CPP/Final/Sort_It_Again.cpp
+./02_CPP/Midterm
+./02_CPP/Midterm/.cph
+./02_CPP/Midterm/.cph/.Choose_Three.cpp_1ec19602a39d654e6b96eabd568cc951.prob
+./02_CPP/Midterm/.cph/.Monkey.cpp_ecf21b3e6249a81a9346e72a2e3add46.prob
+./02_CPP/Midterm/.cph/.Sort_It.cpp_4301eb6907798ac849187c9e2380cd82.prob
+./02_CPP/Midterm/.cph/.Sort_It_2.cpp_659c1f5e004fe09b319e416b023ac27f.prob
+./02_CPP/Midterm/.cph/.Who_Is_It.cpp_f2456b57685229c814ffcb6386abcff0.prob
+./02_CPP/Midterm/.vscode
+./02_CPP/Midterm/.vscode/settings.json
+./02_CPP/Midterm/Choose_Three.cpp
+./02_CPP/Midterm/Monkey.cpp
+./02_CPP/Midterm/output.txt
+./02_CPP/Midterm/Sort_It.cpp
+./02_CPP/Midterm/Sort_It_2.cpp
+./02_CPP/Midterm/Sort_It_2.exe
+./02_CPP/Midterm/Who_Is_It.cpp
+./02_CPP/Week_1
+./02_CPP/Week_1/Module_01
+./02_CPP/Week_1/Module_01/.vscode
+./02_CPP/Week_1/Module_01/EOF.cpp
+./02_CPP/Week_1/Module_01/EOF.exe
+./02_CPP/Week_1/Module_01/if_else.cpp
+./02_CPP/Week_1/Module_01/if_else.exe
+./02_CPP/Week_1/Module_01/input.cpp
+./02_CPP/Week_1/Module_01/input.exe
+./02_CPP/Week_1/Module_01/input.txt
+./02_CPP/Week_1/Module_01/min_max_swap.cpp
+./02_CPP/Week_1/Module_01/min_max_swap.exe
+./02_CPP/Week_1/Module_01/output.txt
+./02_CPP/Week_1/Module_01/print.cpp
+./02_CPP/Week_1/Module_01/print.exe
+./02_CPP/Week_1/Module_01/setprecision.cpp
+./02_CPP/Week_1/Module_01/setprecision.exe
+./02_CPP/Week_1/Module_01/string.cpp
+./02_CPP/Week_1/Module_01/string.exe
+./02_CPP/Week_1/Module_01/Switch.cpp
+./02_CPP/Week_1/Module_01/Switch.exe
+./02_CPP/Week_1/Module_01/ternary_operator.cpp
+./02_CPP/Week_1/Module_01/ternary_operator.exe
+./02_CPP/Week_1/Module_02
+./02_CPP/Week_1/Module_02/Dynamic_Array.cpp
+./02_CPP/Week_1/Module_02/Dynamic_Array.exe
+./02_CPP/Week_1/Module_02/Dynamic_variable.cpp
+./02_CPP/Week_1/Module_02/Dynamic_variable.exe
+./02_CPP/Week_1/Module_02/input.txt
+./02_CPP/Week_1/Module_02/output.txt
+./02_CPP/Week_1/Module_02/Static_Variable.cpp
+./02_CPP/Week_1/Module_02/Static_Variable.exe
+./02_CPP/Week_1/Module_03
+./02_CPP/Week_1/Module_03/.cph
+./02_CPP/Week_1/Module_03/.vscode
+./02_CPP/Week_1/Module_03/Class_Object.cpp
+./02_CPP/Week_1/Module_03/Class_Object_01.cpp
+./02_CPP/Week_1/Module_03/constractor.cpp
+./02_CPP/Week_1/Module_03/Constractor_01.cpp
+./02_CPP/Week_1/Module_03/Dynamic_Object.cpp
+./02_CPP/Week_1/Module_03/Dynamic_Object_return_from_function.cpp
+./02_CPP/Week_1/Module_03/Object_return_from_function.cpp
+./02_CPP/Week_1/Module_03/sorting.cpp
+./02_CPP/Week_1/Module_03/Why_we_need_dynamic_object.cpp
+./02_CPP/Week_1/Practice
+./02_CPP/Week_1/Practice/.cph
+./02_CPP/Week_1/Practice/C_Simple_Calculator.cpp
+./02_CPP/Week_1/Practice/Dynamic_array_Size_increase.cpp
+./02_CPP/Week_1/Practice/Dynamic_array_Size_increase.exe
+./02_CPP/Week_1/Practice/E_Max.cpp
+./02_CPP/Week_1/Practice/F_Reversing.cpp
+./02_CPP/Week_1/Practice/hello.cpp
+./02_CPP/Week_1/Practice/hello.exe
+./02_CPP/Week_1/Practice/input.txt
+./02_CPP/Week_1/Practice/K_Max_and_Min.cpp
+./02_CPP/Week_1/Practice/M_Capital_or_Small_or_Digit.cpp
+./02_CPP/Week_1/Practice/output.txt
+./02_CPP/Week_1/Practice_03
+./02_CPP/Week_1/Practice_03/.cph
+./02_CPP/Week_1/Practice_03/problem_01.cpp
+./02_CPP/Week_2
+./02_CPP/Week_2/Module_5
+./02_CPP/Week_2/Module_5/.vscode
+./02_CPP/Week_2/Module_5/element.cpp
+./02_CPP/Week_2/Module_5/element.exe
+./02_CPP/Week_2/Module_5/input.txt
+./02_CPP/Week_2/Module_5/iterator.cpp
+./02_CPP/Week_2/Module_5/iterator.exe
+./02_CPP/Week_2/Module_5/Modifier.cpp
+./02_CPP/Week_2/Module_5/Modifier.exe
+./02_CPP/Week_2/Module_5/output
+./02_CPP/Week_2/Module_5/output.txt
+./02_CPP/Week_2/Module_5/String.cpp
+./02_CPP/Week_2/Module_5/String.exe
+./02_CPP/Week_2/Module_5/string_input.cpp
+./02_CPP/Week_2/Module_5/string_input.exe
+./02_CPP/Week_2/Module_5/string_stream.cpp
+./02_CPP/Week_2/Module_5/string_stream.exe
+./02_CPP/Week_2/Module_5/tempCodeRunnerFile.cpp
+./02_CPP/Week_2/Module_6
+./02_CPP/Week_2/Module_6/.cph
+./02_CPP/Week_2/Module_6/dynamic_object_copy.cpp
+./02_CPP/Week_2/Module_6/dynamic_object_copy.exe
+./02_CPP/Week_2/Module_6/function_inside_class.cpp
+./02_CPP/Week_2/Module_6/function_inside_class.exe
+./02_CPP/Week_2/Module_6/input.txt
+./02_CPP/Week_2/Module_6/K_I_Love_strings.cpp
+./02_CPP/Week_2/Module_6/output.txt
+./02_CPP/Week_2/Module_6/Q_Reverse_Words.cpp
+./02_CPP/Week_2/Module_6/Q_Reverse_Words.exe
+./02_CPP/Week_2/Module_6/Ranged_Based_forloop.cpp
+./02_CPP/Week_2/Module_6/Ranged_Based_forloop.exe
+./02_CPP/Week_2/Module_6/reverse_function.cpp
+./02_CPP/Week_2/Module_6/reverse_function.exe
+./02_CPP/Week_2/Module_6/reverse_problem.cpp
+./02_CPP/Week_2/Module_6/reverse_problem.exe
+./02_CPP/Week_2/Module_6/sort_string.cpp
+./02_CPP/Week_2/Module_6/sort_string.exe
+./02_CPP/Week_2/Module_6/String_Constructor.cpp
+./02_CPP/Week_2/Module_6/String_Constructor.exe
+./02_CPP/Week_2/Module_6/tempCodeRunnerFile.cpp
+./02_CPP/Week_2/Module_7
+./02_CPP/Week_2/Module_7/Array_of_Object.cpp
+./02_CPP/Week_2/Module_7/Array_of_Object.exe
+./02_CPP/Week_2/Module_7/hello.html
+./02_CPP/Week_2/Module_7/hello.py
+./02_CPP/Week_2/Module_7/input.txt
+./02_CPP/Week_2/Module_7/min_arr_of_obj.cpp
+./02_CPP/Week_2/Module_7/min_arr_of_obj.exe
+./02_CPP/Week_2/Module_7/output.txt
+./02_CPP/Week_2/Module_7/sort_arr_of_object.cpp
+./02_CPP/Week_2/Module_7/sort_arr_of_object.exe
+./02_CPP/Week_2/Problem_Solve
+./02_CPP/Week_2/Problem_Solve/.cph
+./02_CPP/Week_2/Problem_Solve/Almost_Palindrome.cpp
+./02_CPP/Week_2/Problem_Solve/A_Lucky.cpp
+./02_CPP/Week_2/Problem_Solve/B_ICPC_Balloons.cpp
+./02_CPP/Week_2/Problem_Solve/Closest_To_The_Century.cpp
+./02_CPP/Week_2/Problem_Solve/Cricket_Tournament.cpp
+./02_CPP/Week_2/Problem_Solve/Divisible_by_11.cpp
+./02_CPP/Week_2/Problem_Solve/I_Palindrome.cpp
+./02_CPP/Week_2/Problem_Solve/Maximum_Consecutive_Frequency.cpp
+./02_CPP/Week_2/Problem_Solve/Right_There.cpp
+./02_CPP/Week_2/Problem_Solve/U_New_Words.cpp
+./02_CPP/Week_2/Problem_Solve/V_Replace_Word.cpp
+./02_CPP/Week_2/Problem_Solve/Yoga_Class.cpp
+./03_Data-Structure
+./03_Data-Structure/01_Assignment
+./03_Data-Structure/01_Assignment/.cph
+./03_Data-Structure/01_Assignment/.cph/.Duplicate.cpp_cd8c17e193d4ad569dbd565d25819098.prob
+./03_Data-Structure/01_Assignment/.cph/.Get_Difference.cpp_0fe4afb7a3967f8d0d92e7d03aaf8497.prob
+./03_Data-Structure/01_Assignment/.cph/.Get_Prefix_Sum.cpp_e6338fed121d7c50a8793f15d9310c8b.prob
+./03_Data-Structure/01_Assignment/.cph/.hello.cpp_17f4f59e4638314ce0e593478f80c4e9.prob
+./03_Data-Structure/01_Assignment/Duplicate.cpp
+./03_Data-Structure/01_Assignment/Get_Difference.cpp
+./03_Data-Structure/01_Assignment/Get_Prefix_Sum.cpp
+./03_Data-Structure/01_Assignment/hello.cpp
+./03_Data-Structure/01_TimeComplextiy
+./03_Data-Structure/01_TimeComplextiy/.cph
+./03_Data-Structure/01_TimeComplextiy/.cph/.squarRoot.cpp_3c6be608359cad0438242b2f2adbeca8.prob
+./03_Data-Structure/01_TimeComplextiy/.cph/.squarRoot_Complexity.cpp_8e1aa889c90cfb5037b6d8f0a5871e71.prob
+./03_Data-Structure/01_TimeComplextiy/.cph/.squarRoot_Complexity.cpp_e315585488aa8ccd4cece53abc3d0545.prob
+./03_Data-Structure/01_TimeComplextiy/linear_complexity.cpp
+./03_Data-Structure/01_TimeComplextiy/logarithmic_complexity.cpp
+./03_Data-Structure/01_TimeComplextiy/squarRoot.cpp
+./03_Data-Structure/01_TimeComplextiy/squarRoot_Complexity.cpp
+./03_Data-Structure/02_Vector
+./03_Data-Structure/02_Vector/.cph
+./03_Data-Structure/02_Vector/.cph/.Capacity.cpp_72d56818062dcbecbd6f059c49ea09b0.prob
+./03_Data-Structure/02_Vector/.cph/.Element_Access.cpp_29de0158ae0dcda7f56a0f5154f3bbeb.prob
+./03_Data-Structure/02_Vector/.cph/.F_Reversing.cpp_85163dac78b8dcf24de38e744d6c9a54.prob
+./03_Data-Structure/02_Vector/.cph/.input.cpp_9ba157cda75d42f1ed671bb47d1148d4.prob
+./03_Data-Structure/02_Vector/.cph/.iterators.cpp_7b15409e217220c2c220acefea2a7d3a.prob
+./03_Data-Structure/02_Vector/.cph/.L_New_Array.cpp_c532f9745a07194b5cd21d2cd397c714.prob
+./03_Data-Structure/02_Vector/.cph/.vector_initialization.cpp_5561747b2b6c6f63c4ec4b0c9c615863.prob
+./03_Data-Structure/02_Vector/.cph/.vector_Modifiers.cpp_0918ffa823b796d5c8ce7ec222c009e5.prob
+./03_Data-Structure/02_Vector/.cph/.vector_of_String.cpp_324e404cbf4ab41ef7ce60a342429e7a.prob
+./03_Data-Structure/02_Vector/Capacity.cpp
+./03_Data-Structure/02_Vector/Element_Access.cpp
+./03_Data-Structure/02_Vector/F_Reversing.cpp
+./03_Data-Structure/02_Vector/input.cpp
+./03_Data-Structure/02_Vector/iterators.cpp
+./03_Data-Structure/02_Vector/L_New_Array.cpp
+./03_Data-Structure/02_Vector/vector_initialization.cpp
+./03_Data-Structure/02_Vector/vector_Modifiers.cpp
+./03_Data-Structure/02_Vector/vector_of_String.cpp
+./03_Data-Structure/03_Prefix Sum and binary Search
+./03_Data-Structure/03_Prefix Sum and binary Search/.cph
+./03_Data-Structure/03_Prefix Sum and binary Search/.cph/.Binay_search.cpp_7c364fa98f5900fe5873fb75a38cebee.prob
+./03_Data-Structure/03_Prefix Sum and binary Search/.cph/.Equilibrium_index.cpp_1895763beebce8817822b1d0e40289a0.prob
+./03_Data-Structure/03_Prefix Sum and binary Search/.cph/.G_Summation_from_1_to_N.cpp_23b74762a296cd7be1a324ffd8e7eff1.prob
+./03_Data-Structure/03_Prefix Sum and binary Search/.cph/.linear_search.cpp_baa60754aab742dde610865a0787648e.prob
+./03_Data-Structure/03_Prefix Sum and binary Search/.cph/.Running_Sum_of_an_Array.cpp_26d5200abd4a93512478eebf59238fc2.prob
+./03_Data-Structure/03_Prefix Sum and binary Search/.cph/.Search_Query.cpp_85c4603e04994082d6455471956e58f4.prob
+./03_Data-Structure/03_Prefix Sum and binary Search/.cph/.Y_Range_sum_query.cpp_96c35b38db1a4359ac64e66bc57e055f.prob
+./03_Data-Structure/03_Prefix Sum and binary Search/.cph/.Z_Binary_Search.cpp_fa93cc7f29573171f42f274a9980af6c.prob
+./03_Data-Structure/03_Prefix Sum and binary Search/Binay_search.cpp
+./03_Data-Structure/03_Prefix Sum and binary Search/Equilibrium_index.cpp
+./03_Data-Structure/03_Prefix Sum and binary Search/G_Summation_from_1_to_N.cpp
+./03_Data-Structure/03_Prefix Sum and binary Search/linear_search.cpp
+./03_Data-Structure/03_Prefix Sum and binary Search/practice
+./03_Data-Structure/03_Prefix Sum and binary Search/Running_Sum_of_an_Array.cpp
+./03_Data-Structure/03_Prefix Sum and binary Search/Search_Query.cpp
+./03_Data-Structure/03_Prefix Sum and binary Search/Y_Range_sum_query.cpp
+./03_Data-Structure/03_Prefix Sum and binary Search/Z_Binary_Search.cpp
+./03_Data-Structure/04_Singly linked list
+./03_Data-Structure/04_Singly linked list/.cph
+./03_Data-Structure/04_Singly linked list/.cph/.Constructor.cpp_ecef2b2045fc553a5d38c8b3629ec556.prob
+./03_Data-Structure/04_Singly linked list/.cph/.Dynamic_Node.cpp_f6fff3e42090ee3e7c305204bab2a701.prob
+./03_Data-Structure/04_Singly linked list/.cph/.Printing_Singly_linked_list.cpp_c64fc62469b83d9ff1c21631276f7d3d.prob
+./03_Data-Structure/04_Singly linked list/.cph/.singly_linked_list.cpp_d3fde2eb2f1f4b0e27c840394e56b08a.prob
+./03_Data-Structure/04_Singly linked list/Constructor.cpp
+./03_Data-Structure/04_Singly linked list/Create_Node.cpp
+./03_Data-Structure/04_Singly linked list/Dynamic_Node.cpp
+./03_Data-Structure/04_Singly linked list/Printing_Singly_linked_list.cpp
+./03_Data-Structure/05_Singly linked list operation
+./03_Data-Structure/05_Singly linked list operation/.cph
+./03_Data-Structure/05_Singly linked list operation/.cph/.call_by_reference.cpp_2429d8885510107476ca53e8fe9f3b4d.prob
+./03_Data-Structure/05_Singly linked list operation/.cph/.call_by_reference_pointer.cpp_faf43d7719b8b999857cedad1c21337c.prob
+./03_Data-Structure/05_Singly linked list operation/.cph/.call_by_value_pointer_reference.cpp_b7f7cd320d08e0f9de4879166d679d0a.prob
+./03_Data-Structure/05_Singly linked list operation/.cph/.insert_at_anypoint.cpp_f5b80fdb6fa4517079f9571d11a7e8f5.prob
+./03_Data-Structure/05_Singly linked list operation/.cph/.insert_at_tail.cpp_2d77c0a6eb3ad0a56093befdb8bf71f3.prob
+./03_Data-Structure/05_Singly linked list operation/.cph/.insert_at_tail_optimized.cpp_00a4c1314374cef5bde038e5998d971d.prob
+./03_Data-Structure/05_Singly linked list operation/.cph/.insert_in_head.cpp_36e215fb881806e5c5a3039b0ad7b6fe.prob
+./03_Data-Structure/05_Singly linked list operation/.cph/.quize.cpp_c6b438a31e3a1b9d85e868a078de8831.prob
+./03_Data-Structure/05_Singly linked list operation/call_by_reference.cpp
+./03_Data-Structure/05_Singly linked list operation/call_by_reference_pointer.cpp
+./03_Data-Structure/05_Singly linked list operation/call_by_value_pointer_reference.cpp
+./03_Data-Structure/05_Singly linked list operation/insert_at_anypoint.cpp
+./03_Data-Structure/05_Singly linked list operation/insert_at_tail.cpp
+./03_Data-Structure/05_Singly linked list operation/insert_at_tail_optimized.cpp
+./03_Data-Structure/05_Singly linked list operation/insert_in_head.cpp
+./03_Data-Structure/05_Singly linked list operation/quize.cpp
+./03_Data-Structure/06_Singly Linked list more operation
+./03_Data-Structure/06_Singly Linked list more operation/.cph
+./03_Data-Structure/06_Singly Linked list more operation/.cph/.delete_at_anypoint.cpp_dc539f98a7a454341d7192103232393d.prob
+./03_Data-Structure/06_Singly Linked list more operation/.cph/.delete_at_tail.cpp_997039df77c6d3b858d995218fda31d9.prob
+./03_Data-Structure/06_Singly Linked list more operation/.cph/.delete_at_tail.cpp_b49f16312bce1cb24e28dd2925bf9faf.prob
+./03_Data-Structure/06_Singly Linked list more operation/.cph/.delete_head.cpp_33f4ae716f78c186ffe1b01576c2265a.prob
+./03_Data-Structure/06_Singly Linked list more operation/.cph/.Duplicate.cpp_e127120fb2cb3a28ca5f2cf24d27c2ef.prob
+./03_Data-Structure/06_Singly Linked list more operation/.cph/.find_size.cpp_76b766e5a4ea8586d0a4882c1846d9db.prob
+./03_Data-Structure/06_Singly Linked list more operation/.cph/.Get_Difference.cpp_4e4bf5358b310789dc2e9291e3e5bda3.prob
+./03_Data-Structure/06_Singly Linked list more operation/.cph/.Get_Prefix_Sum.cpp_9244f1adb2f3a7939327b76420b79509.prob
+./03_Data-Structure/06_Singly Linked list more operation/.cph/.input_linked_list.cpp_40ee88e1902eec234c9e85039b25fab0.prob
+./03_Data-Structure/06_Singly Linked list more operation/.cph/.insert_at_anypoint.cpp_988e869321e8b39fc8cef765ff0e8f15.prob
+./03_Data-Structure/06_Singly Linked list more operation/.cph/.insert_at_anypoint_google.cpp_13dc68b1df9d6c8a32b5648996ee6a18.prob
+./03_Data-Structure/06_Singly Linked list more operation/.cph/.print_with_recursion.cpp_24ec7a9a6da5834bf83a6fe109a5b802.prob
+./03_Data-Structure/06_Singly Linked list more operation/.cph/.Queries.cpp_cc2fbb5b82610fd01eee38992e8fbc27.prob
+./03_Data-Structure/06_Singly Linked list more operation/.cph/.Queries_with_comment.cpp_a1b5f0f6f0b85954ad097056c7c9187e.prob
+./03_Data-Structure/06_Singly Linked list more operation/.cph/.Remove_Duplicate.cpp_8899edffc3719bd77fb6e3c947d1701c.prob
+./03_Data-Structure/06_Singly Linked list more operation/.cph/.sort_with_selection.cpp_cb8894037f39620ed37938f7e9754b27.prob
+./03_Data-Structure/06_Singly Linked list more operation/01_Duplicate.cpp
+./03_Data-Structure/06_Singly Linked list more operation/02_Get_Prefix_Sum.cpp
+./03_Data-Structure/06_Singly Linked list more operation/03_Get_Difference.cpp
+./03_Data-Structure/06_Singly Linked list more operation/04_Queries.cpp
+./03_Data-Structure/06_Singly Linked list more operation/05_Remove_Duplicate.cpp
+./03_Data-Structure/06_Singly Linked list more operation/delete_at_anypoint.cpp
+./03_Data-Structure/06_Singly Linked list more operation/delete_at_tail.cpp
+./03_Data-Structure/06_Singly Linked list more operation/delete_head.cpp
+./03_Data-Structure/06_Singly Linked list more operation/find_size.cpp
+./03_Data-Structure/06_Singly Linked list more operation/input_linked_list.cpp
+./03_Data-Structure/06_Singly Linked list more operation/insert_at_anypoint.cpp
+./03_Data-Structure/06_Singly Linked list more operation/insert_at_anypoint_google.cpp
+./03_Data-Structure/06_Singly Linked list more operation/print_with_recursion.cpp
+./03_Data-Structure/06_Singly Linked list more operation/Queries_with_comment.cpp
+./03_Data-Structure/06_Singly Linked list more operation/sort_with_selection.cpp
+./03_Data-Structure/08_Doubly_linked_list
+./03_Data-Structure/08_Doubly_linked_list/.cph
+./03_Data-Structure/08_Doubly_linked_list/.cph/.05_insert_at_any_position.cpp_0a49ba263d3e71dd7286577fd0b187ad.prob
+./03_Data-Structure/08_Doubly_linked_list/.cph/.06_delete_at_tail.cpp_68268a7ed50017b2106adeb879a6d50c.prob
+./03_Data-Structure/08_Doubly_linked_list/.cph/.07_delete_at_tail.cpp_6e34ce192bdeaeb4bc81b0a778786ad4.prob
+./03_Data-Structure/08_Doubly_linked_list/.cph/.08_delete_at_anyposition.cpp_61b60e28e9884c92ba3d6fb4bd2f7d6d.prob
+./03_Data-Structure/08_Doubly_linked_list/.cph/.09_input_at_Doubly_linked_list.cpp_2beb7f878321687aeb4121ec059c2dd0.prob
+./03_Data-Structure/08_Doubly_linked_list/.cph/.insert_at_head.cpp_fdc106e670d4f8da37673e42c0132017.prob
+./03_Data-Structure/08_Doubly_linked_list/.cph/.print_Doubly_linked_list.cpp_06b312054bd67ae61ddd510fcda3dabb.prob
+./03_Data-Structure/08_Doubly_linked_list/01_create_Doubly_linked_list.cpp
+./03_Data-Structure/08_Doubly_linked_list/02_print_Doubly_linked_list.cpp
+./03_Data-Structure/08_Doubly_linked_list/03_insert_at_head.cpp
+./03_Data-Structure/08_Doubly_linked_list/04_insert_at_tail.cpp
+./03_Data-Structure/08_Doubly_linked_list/05_insert_at_any_position.cpp
+./03_Data-Structure/08_Doubly_linked_list/06_delete_at_head.cpp
+./03_Data-Structure/08_Doubly_linked_list/07_delete_at_tail.cpp
+./03_Data-Structure/08_Doubly_linked_list/08_delete_at_anyposition.cpp
+./03_Data-Structure/08_Doubly_linked_list/09_input_at_Doubly_linked_list.cpp
+./03_Data-Structure/08_Doubly_linked_list/Module 8_ Extra Practice Problem.md
+./03_Data-Structure/08_Doubly_linked_list/Module 8_ Extra Practice Problem.pdf
+./03_Data-Structure/08_Doubly_linked_list/Module 8_ Extra Practice Problem.txt
+./03_Data-Structure/09_STL_link_&_Cycle_Detection
+./03_Data-Structure/09_STL_link_&_Cycle_Detection/.cph
+./03_Data-Structure/09_STL_link_&_Cycle_Detection/.cph/.03_Modifier.cpp_78c2874c8dad016e056bd837bc6eb637.prob
+./03_Data-Structure/09_STL_link_&_Cycle_Detection/.cph/.04_list_operation.cpp_4038cfa8806acfa1601506ac106835d9.prob
+./03_Data-Structure/09_STL_link_&_Cycle_Detection/.cph/.05_iterator.cpp_3fbfae242467fabfebfca5be9db9e368.prob
+./03_Data-Structure/09_STL_link_&_Cycle_Detection/.cph/.06_reverse_doubly_linked_list.cpp_963b68ae03bd75117ecb89b1fc298ae5.prob
+./03_Data-Structure/09_STL_link_&_Cycle_Detection/.cph/.08_Detect_Cycle.cpp_e5969a794c226f7b0a707fefd7306c2b.prob
+./03_Data-Structure/09_STL_link_&_Cycle_Detection/.cph/.capacity_function.cpp_cd90f7f0a91f7723d2ebc9c7f5e25485.prob
+./03_Data-Structure/09_STL_link_&_Cycle_Detection/.cph/.reverse_linked_list.cpp_5b2d35839f6c301e12b32be4b5d82d96.prob
+./03_Data-Structure/09_STL_link_&_Cycle_Detection/.cph/.stl_list.cpp_f15410c3d3d3d8dd4b81237d7eebc6e5.prob
+./03_Data-Structure/09_STL_link_&_Cycle_Detection/01_stl_list.cpp
+./03_Data-Structure/09_STL_link_&_Cycle_Detection/02_capacity_function.cpp
+./03_Data-Structure/09_STL_link_&_Cycle_Detection/03_Modifier.cpp
+./03_Data-Structure/09_STL_link_&_Cycle_Detection/04_list_operation.cpp
+./03_Data-Structure/09_STL_link_&_Cycle_Detection/05_Operation_function.cpp
+./03_Data-Structure/09_STL_link_&_Cycle_Detection/06_reverse_doubly_linked_list.cpp
+./03_Data-Structure/09_STL_link_&_Cycle_Detection/07_reverse_linked_list.cpp
+./03_Data-Structure/09_STL_link_&_Cycle_Detection/08_Detect_Cycle.cpp
+./03_Data-Structure/09_STL_link_&_Cycle_Detection/List Built-in Functions.docx.pdf
+./03_Data-Structure/09_STL_link_&_Cycle_Detection/Module 9_ Practice Problem.pdf
+./03_Data-Structure/10_LeetCode_Practice_Problem
+./03_Data-Structure/10_LeetCode_Practice_Problem/Hello.cpp
+./03_Data-Structure/10_LeetCode_Practice_Problem/Module 10_ Problem List.pdf
+./03_Data-Structure/11_Stack
+./03_Data-Structure/11_Stack/.cph
+./03_Data-Structure/11_Stack/.cph/.01_Stack_implementation_using_Array.cpp_a4f9148529ac67e48730bc78c9b6aa81.prob
+./03_Data-Structure/11_Stack/.cph/.02_Practice_Stack_implementation_with_user_input copy.cpp_91f44b16ea2400c688e0d24154d7f8ca.prob
+./03_Data-Structure/11_Stack/.cph/.02_Stack_implementation_with_user_input.cpp_a52848034a9656f38acf5953bce2b484.prob
+./03_Data-Structure/11_Stack/.cph/.03_Stack_implementation_Using_list.cpp_fcd8163faa6e4db8adb4f578a1a9bc29.prob
+./03_Data-Structure/11_Stack/.cph/.04_Practice_Stack_implementation_Using_Doubly_linked_list copy 2.cpp_4f77e263928dba41fc9937a01241f084.prob
+./03_Data-Structure/11_Stack/.cph/.04_Stack_implementation_Using_Doubly_linked_list copy.cpp_88218763816be153bbe0a8a7b267f9f1.prob
+./03_Data-Structure/11_Stack/.cph/.05_Stack_with_Build_in_STL.cpp_da834c7cf8ef7ce250f0d2ee660c4105.prob
+./03_Data-Structure/11_Stack/.cph/.06_practice_Stack_implementation_using_Array.cpp_88fd49a9176fbbe142fe3e9e714d492b.prob
+./03_Data-Structure/11_Stack/01_Stack_implementation_using_Array.cpp
+./03_Data-Structure/11_Stack/02_Practice_Stack_implementation_with_user_input copy.cpp
+./03_Data-Structure/11_Stack/02_Stack_implementation_with_user_input copy.cpp
+./03_Data-Structure/11_Stack/03_Stack_implementation_Using_STL_list.cpp
+./03_Data-Structure/11_Stack/04_Practice_Stack_implementation_Using_Doubly_linked_list copy 2.cpp
+./03_Data-Structure/11_Stack/04_Stack_implementation_Using_Doubly_linked_list copy.cpp
+./03_Data-Structure/11_Stack/05_Stack_with_Build_in_STL.cpp
+./03_Data-Structure/11_Stack/06_practice_Stack_implementation_using_Array.cpp
+./03_Data-Structure/11_Stack/output
+./03_Data-Structure/11_Stack/output/06_practice_Stack_implementation_using_Array.exe
+./03_Data-Structure/12_Que
+./03_Data-Structure/12_Que/.cph
+./03_Data-Structure/12_Que/.cph/.01_Queue_implementation.cpp_9ae3a3f520c6387ad8369942d5994ef0.prob
+./03_Data-Structure/12_Que/.cph/.02_Queue_implementation_using_Doubly_linked_list.cpp_825685fc2ed11f3a1f37db0ad2072a63.prob
+./03_Data-Structure/12_Que/.cph/.02_Queue_implementation_using_List.cpp_405f794c24066ef95cb83caac4c9f3c6.prob
+./03_Data-Structure/12_Que/.cph/.04_Queue_STl.cpp_23c4217284603604962c13ffff558817.prob
+./03_Data-Structure/12_Que/.cph/.05_practice_problem.cpp_edecda5d8f8b5653d2e21f94f2e18603.prob
+./03_Data-Structure/12_Que/01_Queue_implementation_using_singly_linked_list.cpp
+./03_Data-Structure/12_Que/02_Queue_implementation_using_Doubly_linked_list copy.cpp
+./03_Data-Structure/12_Que/02_Queue_implementation_using_List.cpp
+./03_Data-Structure/12_Que/04_Queue_STl.cpp
+./03_Data-Structure/12_Que/05_practice_problem.cpp
+./03_Data-Structure/12_Que/Module 12_ Practice Problems.docx.pdf
+./03_Data-Structure/13_Problem_Solving
+./03_Data-Structure/13_Problem_Solving/01_Implement_Stack_using_linked_list.cpp
+./03_Data-Structure/13_Problem_Solving/implement_queue_using_singly_linked_list.cpp
+./03_Data-Structure/13_Problem_Solving/Module 13_ Extra practice problem.pdf
+./03_Data-Structure/13_Problem_Solving/Module 13_ Module Problem Links.docx.pdf
+./03_Data-Structure/14_Problem_for_XPSC.cpp
+./03_Data-Structure/14_Problem_for_XPSC.cpp/.cph
+./03_Data-Structure/14_Problem_for_XPSC.cpp/.cph/.A_Cover_in_Water.cpp_b806603176cf0186dc86510ff9aac96c.prob
+./03_Data-Structure/14_Problem_for_XPSC.cpp/.cph/.A_Doremy_s_Paint_3.cpp_6d8d0ebd6377f070d4a85e62d96c4b95.prob
+./03_Data-Structure/14_Problem_for_XPSC.cpp/.cph/.A_Dr_TC.cpp_5c4cb1a5c046112e086f2c11dfcf75f6.prob
+./03_Data-Structure/14_Problem_for_XPSC.cpp/.cph/.A_Fashionable_Array.cpp_f239b5febbcac3779111c3a113493b81.prob
+./03_Data-Structure/14_Problem_for_XPSC.cpp/.cph/.A_Phone_Desktop.cpp_da8ca7b0b420a15a944a3826b6d38192.prob
+./03_Data-Structure/14_Problem_for_XPSC.cpp/.cph/.A_Problem_Generator.cpp_8828dd0f54226824ad7490cafdf23462.prob
+./03_Data-Structure/14_Problem_for_XPSC.cpp/.cph/.A_Simple_Palindrome.cpp_167f347287557484440aa866f9833094.prob
+./03_Data-Structure/14_Problem_for_XPSC.cpp/.cph/.A_Strong_Password.cpp_8b8b40de4880fb9034d93fed32f2685e.prob
+./03_Data-Structure/14_Problem_for_XPSC.cpp/.cph/.A_Three_Decks.cpp_effe78de3ef77815d74c7b8c0834990e.prob
+./03_Data-Structure/14_Problem_for_XPSC.cpp/.cph/.A_Two_Elevators.cpp_b5aeafb5cef25cee0ea51345f890a291.prob
+./03_Data-Structure/14_Problem_for_XPSC.cpp/A_Cover_in_Water.cpp
+./03_Data-Structure/14_Problem_for_XPSC.cpp/A_Doremy_s_Paint_3.cpp
+./03_Data-Structure/14_Problem_for_XPSC.cpp/A_Dr_TC.cpp
+./03_Data-Structure/14_Problem_for_XPSC.cpp/A_Fashionable_Array.cpp
+./03_Data-Structure/14_Problem_for_XPSC.cpp/A_Phone_Desktop.cpp
+./03_Data-Structure/14_Problem_for_XPSC.cpp/A_Problem_Generator.cpp
+./03_Data-Structure/14_Problem_for_XPSC.cpp/A_Simple_Palindrome.cpp
+./03_Data-Structure/14_Problem_for_XPSC.cpp/A_Strong_Password.cpp
+./03_Data-Structure/14_Problem_for_XPSC.cpp/A_Three_Decks.cpp
+./03_Data-Structure/14_Problem_for_XPSC.cpp/A_Two_Elevators.cpp
+./03_Data-Structure/14_Problem_for_XPSC.cpp/output
+./03_Data-Structure/14_Problem_for_XPSC.cpp/output/A_Doremy_s_Paint_3.exe
+./03_Data-Structure/15_Binary_Tree
+./03_Data-Structure/15_Binary_Tree/.cph
+./03_Data-Structure/15_Binary_Tree/.cph/.02.preOrder_print.cpp_e1f2e412efa358a249e8747a0d39aacc.prob
+./03_Data-Structure/15_Binary_Tree/.cph/.03.inOrder_traversal.cpp_6ca3683610f16e7e192caba612f67961.prob
+./03_Data-Structure/15_Binary_Tree/.cph/.04.Post_Order_travarsal.cpp_8e676696ecc1fb061e59d9472ee15ead.prob
+./03_Data-Structure/15_Binary_Tree/01_implement_Binary_tree.cpp
+./03_Data-Structure/15_Binary_Tree/02.preOrder_traversal_print.cpp
+./03_Data-Structure/15_Binary_Tree/03.inOrder_traversal.cpp
+./03_Data-Structure/15_Binary_Tree/04.Post_Order_traversal.cpp
+./03_Data-Structure/16_Operation_on_Binary_tree.cpp
+./03_Data-Structure/16_Operation_on_Binary_tree.cpp/.cph
+./03_Data-Structure/16_Operation_on_Binary_tree.cpp/.cph/.01_level_order_traversal.cpp_357b9052ff19bcc4c712dbc2299e9943.prob
+./03_Data-Structure/16_Operation_on_Binary_tree.cpp/.cph/.02.Input_Practice.cpp_3020201963f6149c344331f6d762b763.prob
+./03_Data-Structure/16_Operation_on_Binary_tree.cpp/.cph/.02.input_take_in_tree.cpp_99160595bb4ccb53b9be65618b042c87.prob
+./03_Data-Structure/16_Operation_on_Binary_tree.cpp/.cph/.03.Counts_Nodes_in_Tree.cpp_15da92bbb66c37cbd9f3d3be6667ea43.prob
+./03_Data-Structure/16_Operation_on_Binary_tree.cpp/.cph/.04.Counts_leaf_Node.cpp_75a8ab7c2b131e75e57e596a750ec12f.prob
+./03_Data-Structure/16_Operation_on_Binary_tree.cpp/.cph/.05.Height_tree.cpp_8be93170962e63dcbbfe282c79e83e04.prob
+./03_Data-Structure/16_Operation_on_Binary_tree.cpp/.cph/.06.Practice_all.cpp_c0bccaf0aa4cda324a91b88fdb99f835.prob
+./03_Data-Structure/16_Operation_on_Binary_tree.cpp/01_level_order_traversal.cpp
+./03_Data-Structure/16_Operation_on_Binary_tree.cpp/02.Input_Practice.cpp
+./03_Data-Structure/16_Operation_on_Binary_tree.cpp/02.input_take_in_tree.cpp
+./03_Data-Structure/16_Operation_on_Binary_tree.cpp/03.Counts_Nodes_in_Tree.cpp
+./03_Data-Structure/16_Operation_on_Binary_tree.cpp/04.Counts_leaf_Node.cpp
+./03_Data-Structure/16_Operation_on_Binary_tree.cpp/05.Height_tree.cpp
+./03_Data-Structure/16_Operation_on_Binary_tree.cpp/06.Practice_all.cpp
+./03_Data-Structure/16_Operation_on_Binary_tree.cpp/Left_leaf_view.cpp
+./03_Data-Structure/17_Problem_solving_Binary.cpp
+./03_Data-Structure/17_Problem_solving_Binary.cpp/.cph
+./03_Data-Structure/17_Problem_solving_Binary.cpp/.cph/.01_Pair_STL .cpp_f01905cf1f99d06e853ecde1726310f6.prob
+./03_Data-Structure/17_Problem_solving_Binary.cpp/.cph/.01_Pair_STL.cpp_110add4599110ab99e6c47cb3c3dcd5f.prob
+./03_Data-Structure/17_Problem_solving_Binary.cpp/.cph/.02_vector_Pair.cpp_a820886d153380fb22932751df1b1232.prob
+./03_Data-Structure/17_Problem_solving_Binary.cpp/.cph/.Main.java_17300241e5d7ae7e87aa684866577ac7.prob
+./03_Data-Structure/17_Problem_solving_Binary.cpp/01_Pair_STL .cpp
+./03_Data-Structure/17_Problem_solving_Binary.cpp/02_Vector_Pair.cpp
+./03_Data-Structure/17_Problem_solving_Binary.cpp/Main.java
+./03_Data-Structure/19_BST
+./03_Data-Structure/19_BST/.cph
+./03_Data-Structure/19_BST/.cph/.01_Search_in_bst.cpp_4bba51419aa748a57ab5f2e715985800.prob
+./03_Data-Structure/19_BST/.cph/.02_insert_at_BST.cpp_2574208316d81c38d30ec159931c4da3.prob
+./03_Data-Structure/19_BST/.cph/.02_insert_at_tree.cpp_9348be9402786a4844abd0ac5305b7fe.prob
+./03_Data-Structure/19_BST/.cph/.03_Converst_Array_to_BST.cpp_c16c7cf602aa888331c8739fad1c34f9.prob
+./03_Data-Structure/19_BST/.cph/.Practice.cpp_412b6d16101322548715545abc1a992b.prob
+./03_Data-Structure/19_BST/01_Search_in_bst.cpp
+./03_Data-Structure/19_BST/02_insert_at_BST.cpp
+./03_Data-Structure/19_BST/03_Converst_Array_to_BST.cpp
+./03_Data-Structure/19_BST/Practice.cpp
+./03_Data-Structure/20_Heap
+./03_Data-Structure/20_Heap/.cph
+./03_Data-Structure/20_Heap/.cph/.03_delete_at_heap.cpp_c92ef4d6ea74d02dc6a181d713f967ec.prob
+./03_Data-Structure/20_Heap/.cph/.insert_at_max_heap.cpp_6ee4e587dba6810b5f1a373a53c3abf2.prob
+./03_Data-Structure/20_Heap/.cph/.insert_at_min_heap.cpp_fbc641bc7486dd38c11c0d5d0f402dea.prob
+./03_Data-Structure/20_Heap/01_insert_at_max_heap.cpp
+./03_Data-Structure/20_Heap/02_insert_at_min_heap.cpp
+./03_Data-Structure/20_Heap/03_delete_at_heap.cpp
+./03_Data-Structure/21_STL
+./03_Data-Structure/21_STL/.cph
+./03_Data-Structure/21_STL/.cph/.01_prority_queue.cpp_2c04e42298210f39019a17988778a2c5.prob
+./03_Data-Structure/21_STL/.cph/.02_custom_Compare_class.cpp_82674461c7166bc9545283ba729142df.prob
+./03_Data-Structure/21_STL/.cph/.03_map.cpp_a23e8d585439cb1ffb96882987151634.prob
+./03_Data-Structure/21_STL/.cph/.04_word_count.cpp_bdb095c04cb4f143bb603e1896a2377d.prob
+./03_Data-Structure/21_STL/.cph/.05_set.cpp_98f27c50d284569814c7481525216945.prob
+./03_Data-Structure/21_STL/01_prority_queue.cpp
+./03_Data-Structure/21_STL/02_custom_Compare_class.cpp
+./03_Data-Structure/21_STL/03_map.cpp
+./03_Data-Structure/21_STL/04_word_count.cpp
+./03_Data-Structure/21_STL/05_set.cpp
+./03_Data-Structure/Contest_01
+./03_Data-Structure/Contest_01/.cph
+./03_Data-Structure/Contest_01/.cph/.07_float_Double.cpp_9ec6903f370926b36f8ea97aaff88908.prob
+./03_Data-Structure/Contest_01/.cph/.First_Non_Repeating_Character.cpp_dac4120fdc6d0e30a6d17e3571cd162b.prob
+./03_Data-Structure/Contest_01/.cph/.M_th_Character_of_Compression.cpp_fe3bd3d8764fd00e64b4be754821e063.prob
+./03_Data-Structure/Contest_01/.cph/.Robots_Against_Aliens_Equal_Strength.cpp_2a3c02ca69f837df3522baa9807137b9.prob
+./03_Data-Structure/Contest_01/.cph/.Selling_Online_Course.cpp_53521f3564e399ec15d07df81c45ac11.prob
+./03_Data-Structure/Contest_01/01_M_th_Character_of_Compression.cpp
+./03_Data-Structure/Contest_01/07_float_Double.cpp
+./03_Data-Structure/Contest_01/First_Non_Repeating_Character.cpp
+./03_Data-Structure/Contest_01/M_th_Character_of_Compression.cpp
+./03_Data-Structure/Contest_01/robots.cpp
+./03_Data-Structure/Contest_01/Robots_Against_Aliens_Equal_Strength.cpp
+./03_Data-Structure/Contest_01/Selling_Online_Course.cpp
+./03_Data-Structure/Contest_02
+./03_Data-Structure/Contest_02/.cph
+./03_Data-Structure/Contest_02/.cph/.Equal_Distribution.cpp_4217923fe3b8cf49cec79fe22a8408e7.prob
+./03_Data-Structure/Contest_02/.cph/.Mirror_s_Pattern.cpp_0927573a5b33ab6a69c4bb9a3631ec8b.prob
+./03_Data-Structure/Contest_02/.cph/.Segregate_Even_and_Odd_Nodes.cpp_50b6229a28538aca4691360d26bf883c.prob
+./03_Data-Structure/Contest_02/.cph/.Silent_Days_in_the_City.cpp_8abd2962f4b333e4ef419f739a627fab.prob
+./03_Data-Structure/Contest_02/.cph/.Silent_Days_in_the_City_Upgraded.cpp_7d9de458cc9e02502e76a03c33fe9593.prob
+./03_Data-Structure/Contest_02/.cph/.The_Brothers_of_Alexandria.cpp_02b0cef79c2adfd16809a3a6c13f814a.prob
+./03_Data-Structure/Contest_02/Equal_Distribution.cpp
+./03_Data-Structure/Contest_02/Mirror_s_Pattern.cpp
+./03_Data-Structure/Contest_02/Segregate_Even_and_Odd_Nodes.cpp
+./03_Data-Structure/Contest_02/Silent_Days_in_the_City.cpp
+./03_Data-Structure/Contest_02/Silent_Days_in_the_City_Upgraded.cpp
+./03_Data-Structure/Contest_02/The_Brothers_of_Alexandria.cpp
+./03_Data-Structure/Final_Exam
+./03_Data-Structure/Final_Exam/.cph
+./03_Data-Structure/Final_Exam/.cph/.Leaf_Nodes.cpp_15a571b9ea889c48e4c5bcbd1e219e7b.prob
+./03_Data-Structure/Final_Exam/.cph/.Level_Nodes.cpp_30ffadfc6211dcdeb726fd8dbad91bfa.prob
+./03_Data-Structure/Final_Exam/.cph/.Perfect_Binary_Tree.cpp_3fc6e2d13da5d6deb4a75b97d107579b.prob
+./03_Data-Structure/Final_Exam/.cph/.Print_Outer_Tree.cpp_c5201e98504b0170baa5f09cc0535792.prob
+./03_Data-Structure/Final_Exam/.cph/.Sum_Without_Leaf.cpp_e96490c636acf4f1abc9504c02ca284f.prob
+./03_Data-Structure/Final_Exam/Leaf_Nodes.cpp
+./03_Data-Structure/Final_Exam/Level_Nodes.cpp
+./03_Data-Structure/Final_Exam/Perfect_Binary_Tree.cpp
+./03_Data-Structure/Final_Exam/Print_Outer_Tree.cpp
+./03_Data-Structure/Final_Exam/Sum_Without_Leaf.cpp
+./03_Data-Structure/Midterm_Exam
+./03_Data-Structure/Midterm_Exam/.cph
+./03_Data-Structure/Midterm_Exam/.cph/.Browser_History.cpp_21bebda465a8c1cb389896ef75e89734.prob
+./03_Data-Structure/Midterm_Exam/.cph/.Is_It_Valid.cpp_9e300e43e18762311958131fa159e236.prob
+./03_Data-Structure/Midterm_Exam/.cph/.Queries_Again.cpp_6710acff7da4f9be421250c46f681c96.prob
+./03_Data-Structure/Midterm_Exam/.cph/.Same_or_Not.cpp_81904e7b919bea7cf94d97e4c1ac650e.prob
+./03_Data-Structure/Midterm_Exam/.cph/.Same_or_Not_II.cpp_f8650bc9fe6388b613da7661625c8519.prob
+./03_Data-Structure/Midterm_Exam/Browser_History.cpp
+./03_Data-Structure/Midterm_Exam/Is_It_Valid.cpp
+./03_Data-Structure/Midterm_Exam/Queries_Again.cpp
+./03_Data-Structure/Midterm_Exam/Same_or_Not.cpp
+./03_Data-Structure/Midterm_Exam/Same_or_Not_II.cpp
+./03_Data-Structure/Module_practice.cpp
+./03_Data-Structure/Module_practice.cpp/.cph
+./03_Data-Structure/Module_practice.cpp/.cph/.01_duplicate.cpp_e2896d4c39826f3a5d0bb12188bd0b43.prob
+./03_Data-Structure/Module_practice.cpp/.cph/.01_print_Size.cpp_f1a406c04da2f738ea4a29fe039b5802.prob
+./03_Data-Structure/Module_practice.cpp/.cph/.02_Duplicate.cpp_f4affc296537087d1fadd493328e0948.prob
+./03_Data-Structure/Module_practice.cpp/.cph/.binary_Search.cpp_746a57e62d135e75bf1baae8b253952b.prob
+./03_Data-Structure/Module_practice.cpp/.cph/.prefix_sum.cpp_0fca91a632aa44dd2a9071cc5e7a26df.prob
+./03_Data-Structure/Module_practice.cpp/.cph/.singly_linked_list.cpp_4bc1d4a09e0dce4dfb94287a686d1877.prob
+./03_Data-Structure/Module_practice.cpp/01_print_Size.cpp
+./03_Data-Structure/Module_practice.cpp/02_duplicate.cpp
+./03_Data-Structure/Module_practice.cpp/binary_Search.cpp
+./03_Data-Structure/Module_practice.cpp/pointer.cpp
+./03_Data-Structure/Module_practice.cpp/prefix_sum.cpp
+./03_Data-Structure/Module_practice.cpp/singly_linked_list.cpp
+./03_Data-Structure/Searching
+./03_Data-Structure/Searching/.cph
+./03_Data-Structure/Searching/.cph/.binary_search.cpp_4766c7b59633e93fbcb68a8ba161a9f2.prob
+./03_Data-Structure/Searching/binary_search.cpp
+./03_Data-Structure/Searching/output
+./03_Data-Structure/Searching/output/binary_search.exe
+./03_Data-Structure/Sorting
+./03_Data-Structure/Sorting/.cph
+./03_Data-Structure/Sorting/.cph/.01_selection_sort.cpp_b5ec827356eb82fbe0b75dbedae8863c.prob
+./03_Data-Structure/Sorting/01_selection_sort.cpp
+./04_Algorithm
+./04_Algorithm/01_Graph
+./04_Algorithm/01_Graph/01_Module_graph_representation
+./04_Algorithm/01_Graph/01_Module_graph_representation/01_adjacency_matrix_of_undirected_graph.cpp
+./04_Algorithm/01_Graph/01_Module_graph_representation/01_adjacency_matrix_of_undirected_graph.exe
+./04_Algorithm/01_Graph/01_Module_graph_representation/02_adjacency_matrix_of_directed_graph.cpp
+./04_Algorithm/01_Graph/01_Module_graph_representation/02_adjacency_matrix_of_directed_graph.exe
+./04_Algorithm/01_Graph/01_Module_graph_representation/03_adjancency_list_of_undirected_graph.cpp
+./04_Algorithm/01_Graph/01_Module_graph_representation/04_adjacent_edge_undirected.cpp
+./04_Algorithm/01_Graph/01_Module_graph_representation/04_adjacent_edge_undirected.exe
+./04_Algorithm/01_Graph/01_Module_graph_representation/input.txt
+./04_Algorithm/01_Graph/01_Module_graph_representation/output
+./04_Algorithm/01_Graph/01_Module_graph_representation/output.txt
+./04_Algorithm/01_Graph/02_Module_Breath_first_search
+./04_Algorithm/01_Graph/02_Module_Breath_first_search/.cph
+./04_Algorithm/01_Graph/02_Module_Breath_first_search/01_Graph_travarsal_BFS.cpp
+./04_Algorithm/01_Graph/02_Module_Breath_first_search/02_search_a_node_visited_or_not.cpp
+./04_Algorithm/01_Graph/02_Module_Breath_first_search/03_single_source_shortest_distance.cpp
+./04_Algorithm/01_Graph/02_Module_Breath_first_search/04_Path_printing_using_BFS.cpp
+./04_Algorithm/01_Graph/02_Module_Breath_first_search/output.txt
+./04_Algorithm/01_Graph/02_Module_Breath_first_search/search_a_node_visited_or_not.exe
+./04_Algorithm/01_Graph/03_Module_DFS
+./04_Algorithm/01_Graph/03_Module_DFS/.cph
+./04_Algorithm/01_Graph/03_Module_DFS/01_dfs_travarsal.cpp
+./04_Algorithm/01_Graph/03_Module_DFS/02_dfs_on_2d_grid.cpp
+./04_Algorithm/01_Graph/03_Module_DFS/03_practice_dfs_2d_grid.cpp
+./04_Algorithm/01_Graph/03_Module_DFS/04_bfs_on_2d_graph.cpp
+./04_Algorithm/01_Graph/03_Module_DFS/05_find_element.cpp
+./04_Algorithm/01_Graph/03_Module_DFS/06_can_go_end.cpp
+./04_Algorithm/01_Graph/06_Module_Cycle_detection
+./04_Algorithm/01_Graph/06_Module_Cycle_detection/.cph
+./04_Algorithm/01_Graph/06_Module_Cycle_detection/01_Detect_cycle_in_undirected_graph_using_BFS.cpp
+./04_Algorithm/01_Graph/06_Module_Cycle_detection/01_Practice_Detect_cycle_in_undirected_graph.cpp
+./04_Algorithm/01_Graph/06_Module_Cycle_detection/02_Detect_cycle_in_undirected_graph_using_DFS.cpp
+./04_Algorithm/01_Graph/06_Module_Cycle_detection/03_Detect_cycle_in_Directed_graph_using_DFS.cpp
+./04_Algorithm/01_Graph/07_Module_dijkstra_Algorithm
+./04_Algorithm/01_Graph/07_Module_dijkstra_Algorithm/.cph
+./04_Algorithm/01_Graph/07_Module_dijkstra_Algorithm/01.Weighted_undirected_graph_input.cpp
+./04_Algorithm/01_Graph/07_Module_dijkstra_Algorithm/02_naiv_Dijkstra_algorithm.cpp
+./04_Algorithm/01_Graph/07_Module_dijkstra_Algorithm/03.Optimize_Dijkstra_algorithm.cpp
+./04_Algorithm/01_Graph/09_Module_Bellmon_ford_Algorithm
+./04_Algorithm/01_Graph/09_Module_Bellmon_ford_Algorithm/.cph
+./04_Algorithm/01_Graph/09_Module_Bellmon_ford_Algorithm/01_Bellmon_ford_Algorithm.cpp
+./04_Algorithm/01_Graph/10_Floyd_Warshall_Algorithm
+./04_Algorithm/01_Graph/10_Floyd_Warshall_Algorithm/.cph
+./04_Algorithm/01_Graph/10_Floyd_Warshall_Algorithm/01_Floyd_warshal_Implement.cpp
+./04_Algorithm/01_Graph/10_Floyd_Warshall_Algorithm/02_Negetive_Cycle_detection.cpp
+./04_Algorithm/01_Graph/11_Disjoint_set
+./04_Algorithm/01_Graph/11_Disjoint_set/.cph
+./04_Algorithm/01_Graph/11_Disjoint_set/01_find.cpp
+./04_Algorithm/01_Graph/11_Disjoint_set/02_find_node_using_recursion.cpp
+./04_Algorithm/01_Graph/11_Disjoint_set/03_find_using_recursion_Optimize.cpp
+./04_Algorithm/01_Graph/11_Disjoint_set/04_Union.cpp
+./04_Algorithm/01_Graph/11_Disjoint_set/05_Cycle_Detection.cpp
+./04_Algorithm/01_Graph/12_Module_Practice
+./04_Algorithm/01_Graph/12_Module_Practice/.cph
+./04_Algorithm/01_Graph/12_Module_Practice/01_Problems
+./04_Algorithm/01_Graph/12_Module_Practice/C_Dijkstra.cpp
+./04_Algorithm/01_Graph/12_Module_Practice/D_Roads_not_only_in_Berland.cpp
+./04_Algorithm/01_Graph/12_Module_Practice/Road_Construction.cpp
+./04_Algorithm/01_Graph/12_Module_Practice/Sundarban_path.cpp
+./04_Algorithm/01_Graph/13_Dynamic Programming
+./04_Algorithm/01_Graph/13_Dynamic Programming/.cph
+./04_Algorithm/01_Graph/13_Dynamic Programming/01Practice_Problem_set
+./04_Algorithm/01_Graph/13_Dynamic Programming/02_Fibonassi.cpp
+./04_Algorithm/01_Graph/13_Dynamic Programming/03_Fibonacci_optimization.cpp
+./04_Algorithm/01_Graph/13_Dynamic Programming/04_Fibonacci_bottom_to_top.cpp
+./04_Algorithm/01_Graph/13_Dynamic Programming/D_Print_Digits_using_Recursion.cpp
+./04_Algorithm/01_Graph/14_Knanpsack.cpp
+./04_Algorithm/01_Graph/14_Knanpsack.cpp/.cph
+./04_Algorithm/01_Graph/14_Knanpsack.cpp/01_knapsack.cpp
+./04_Algorithm/01_Graph/14_Knanpsack.cpp/02_knapsack_using_dp.cpp
+./04_Algorithm/01_Graph/14_Knanpsack.cpp/03_subset_sum.cpp
+./04_Algorithm/01_Graph/14_Knanpsack.cpp/A_Print_Recursion.cpp
+./04_Algorithm/01_Graph/14_Knanpsack.cpp/B_Print_from_1_to_N.cpp
+./04_Algorithm/01_Graph/14_Knanpsack.cpp/C_Print_from_N_to_1.cpp
+./04_Algorithm/01_Graph/14_Knanpsack.cpp/D_Print_Digits_using_Recursion.cpp
+./04_Algorithm/01_Graph/14_Knanpsack.cpp/E_Base_Converssion.cpp
+./04_Algorithm/01_Graph/14_Knanpsack.cpp/F_Print_Even_Indices.cpp
+./04_Algorithm/01_Graph/14_Knanpsack.cpp/Practice Problem
+./04_Algorithm/01_Graph/14_Knanpsack.cpp/U_Knapsack.cpp
+./04_Algorithm/01_Graph/Assignment_01
+./04_Algorithm/01_Graph/Assignment_01/.cph
+./04_Algorithm/01_Graph/Assignment_01/Can_Go.cpp
+./04_Algorithm/01_Graph/Assignment_01/Connected_Nodes.cpp
+./04_Algorithm/01_Graph/Assignment_01/Connected_or_Not.cpp
+./04_Algorithm/01_Graph/Assignment_01/Connected_or_Not_2.cpp
+./04_Algorithm/01_Graph/Assignment_01/Count_Apartments.cpp
+./04_Algorithm/01_Graph/Assignment_01/Count_Apartments_II.cpp
+./04_Algorithm/01_Graph/Assignment_02
+./04_Algorithm/01_Graph/Assignment_02/.cph
+./04_Algorithm/01_Graph/Assignment_02/Can_Go_Again.cpp
+./04_Algorithm/01_Graph/Assignment_02/Cycle_of_Edges.cpp
+./04_Algorithm/01_Graph/Assignment_02/Shortest_Distance.cpp
+./04_Algorithm/01_Graph/Assignment_02/Water.cpp
+./04_Algorithm/01_Graph/Final
+./04_Algorithm/01_Graph/Final/.cph
+./04_Algorithm/01_Graph/Final/Adventure.cpp
+./04_Algorithm/01_Graph/Final/Make_It.cpp
+./04_Algorithm/01_Graph/Final/Pile_of_Word.cpp
+./04_Algorithm/01_Graph/Final/Tetranacci_Number_I.cpp
+./04_Algorithm/01_Graph/Final/Tetranacci_Number_II.cpp
+./04_Algorithm/01_Graph/Mid_final
+./04_Algorithm/01_Graph/Mid_final/.cph
+./04_Algorithm/01_Graph/Mid_final/Area_of_Component.cpp
+./04_Algorithm/01_Graph/Mid_final/Knight_Moves.cpp
+./04_Algorithm/01_Graph/Mid_final/Maze.cpp
+./04_Algorithm/01_Graph/Mid_final/Minimum_Knight_moves.cpp
+./04_Algorithm/01_Graph/Mid_final/Same_Component.cpp
+./04_Algorithm/01_Graph/Mid_final/test.cpp
+./04_Algorithm/01_Graph/Practice
+./04_Algorithm/01_Graph/Practice/.cph
+./04_Algorithm/01_Graph/Practice/01_adjacency_Matrix.cpp
+./04_Algorithm/01_Graph/Practice/02_adjacency_Matrix_directed_graph.cpp
+./04_Algorithm/01_Graph/Practice/03_adjancency_list_of_undirected_graph.cpp
+./04_Algorithm/01_Graph/Practice/04_adjancency_list_of_directed_graph.cpp
+./04_Algorithm/01_Graph/Practice/05.end_of_Module_01
+./04_Algorithm/01_Graph/Practice/06.BFS_Graph_travarsal.cpp
+./04_Algorithm/01_Graph/Practice/07_BFS_Search_Node.cpp
+./04_Algorithm/01_Graph/Practice/08_Distance_using_BFS.cpp
+./04_Algorithm/01_Graph/Practice/09.end_of_module2
+./04_Algorithm/01_Graph/Practice/10_DFS_travarsal.cpp
+./04_Algorithm/01_Graph/Practice/11_PracticeProblem_1_Number_of_node_visited.cpp
+./04_Algorithm/01_Graph/Practice/12_PracticeProblem_2_Number_of_components.cpp
+./04_Algorithm/01_Graph/Practice/13_PracticeProblem_3_Number_of_nodes_in_components.cpp
+./04_Algorithm/01_Graph/Practice/14_DFS_on_2d_grid.cpp
+./04_Algorithm/01_Graph/Practice/15_find_distance_between_two_node_on_grid.cpp
+./Book
+./Book/Competitive Programming 3.pdf
+./Book/Competitive Programming.pdf
+./Book/Concrete Mathematics 2e.pdf
+./Book/looking-for-a-challenge-2-en.pdf
+./Book/Programming Camp Syllabus.pdf
+./CodeChef
+./CodeChef/Contest-START-250C
+./CodeChef/Contest-START-250C/.cph
+./CodeChef/Contest-START-250C/.cph/.Jumping_Cost.cpp_3241012603e33a922569357030ad28c3.prob
+./CodeChef/Contest-START-250C/.cph/.Subsequence_1.cpp_97023dc26beb4ab0b2f3e92b1214e0c6.prob
+./CodeChef/Contest-START-250C/Jumping_Cost.cpp
+./CodeChef/Contest-START-250C/Subsequence_1.cpp
+./CodeChef/Contest-starter - 237
+./CodeChef/Contest-starter - 237/.cph
+./CodeChef/Contest-starter - 237/.cph/.DIividing_Candies.cpp_9f87c986415cffaf3d72f5958cf5c53f.prob
+./CodeChef/Contest-starter - 237/.cph/.Final_Element.cpp_4e9dda090620a33926eae582d1c5d204.prob
+./CodeChef/Contest-starter - 237/.cph/.Make_Triangle.cpp_4c2e7256ab995c70b277d5bdd52fb80a.prob
+./CodeChef/Contest-starter - 237/.cph/.Subset_Min_Max.cpp_3766b33e40a8bf1dee05ddccd9796c4e.prob
+./CodeChef/Contest-starter - 237/DIividing_Candies.cpp
+./CodeChef/Contest-starter - 237/Final_Element.cpp
+./CodeChef/Contest-starter - 237/Make_Triangle.cpp
+./CodeChef/Contest-starter - 237/Subset_Min_Max.cpp
+./CodeChef/Contest-Starters 236
+./CodeChef/Contest-Starters 236/.cph
+./CodeChef/Contest-Starters 236/.cph/.Cute_Substrings.cpp_52d07e82a43b2a7e1b17803916c0b82b.prob
+./CodeChef/Contest-Starters 236/.cph/.Extra_Guests.cpp_e1d12f1fe560a78f1d4ca067ffc07e08.prob
+./CodeChef/Contest-Starters 236/.cph/.Palindrome_Check.cpp_cb716d475d7b28d9e1da5769c1287617.prob
+./CodeChef/Contest-Starters 236/.cph/.Shift_And_Sort.cpp_b16114f9d6225343fdd675962b899a98.prob
+./CodeChef/Contest-Starters 236/Cute_Substrings.cpp
+./CodeChef/Contest-Starters 236/Extra_Guests.cpp
+./CodeChef/Contest-Starters 236/Palindrome_Check.cpp
+./CodeChef/Contest-Starters 236/Shift_And_Sort.cpp
+./CodeChef/Contest-Starters 238
+./CodeChef/Contest-Starters 239
+./CodeChef/Contest-Starters 239/.cph
+./CodeChef/Contest-Starters 239/.cph/.Beginnings_and_Endings.cpp_3778157e80196da289c28a3e9ccef3fe.prob
+./CodeChef/Contest-Starters 239/.cph/.Magic_Mirror.cpp_b75de0b386b2e16eefb1e5ecb07af436.prob
+./CodeChef/Contest-Starters 239/.cph/.Planting_Roses.cpp_a61fb067373e14bdb630fdec9f0ad8bd.prob
+./CodeChef/Contest-Starters 239/.cph/.Subarray_Split_Easy.cpp_dde0ff7ce46cafa37b181f7c8421cd00.prob
+./CodeChef/Contest-Starters 239/Beginnings_and_Endings.cpp
+./CodeChef/Contest-Starters 239/Magic_Mirror.cpp
+./CodeChef/Contest-Starters 239/Planting_Roses.cpp
+./CodeChef/Contest-Starters 239/Subarray_Split_Easy.cpp
+./CodeChef/Contest-Starters 240
+./CodeChef/Contest-Starters 240/.cph
+./CodeChef/Contest-Starters 240/.cph/.Binary_Smile.cpp_b345bc46d5a630534efe339b79b03816.prob
+./CodeChef/Contest-Starters 240/.cph/.Comfortable_Seating.cpp_39c653d38c869d79fee217e7d2790ebd.prob
+./CodeChef/Contest-Starters 240/.cph/.Counting_Characters.cpp_b0fdee4fd17bae17ecf419089353a119.prob
+./CodeChef/Contest-Starters 240/.cph/.Counting_LCM_Easy.cpp_2e40b81feecd52bc3c602a279c53af10.prob
+./CodeChef/Contest-Starters 240/.cph/.Points_Table.cpp_4ca6e7095e40fce043270528e9c463f4.prob
+./CodeChef/Contest-Starters 240/Binary_Smile.cpp
+./CodeChef/Contest-Starters 240/Comfortable_Seating.cpp
+./CodeChef/Contest-Starters 240/Counting_Characters.cpp
+./CodeChef/Contest-Starters 240/Counting_LCM_Easy.cpp
+./CodeChef/Contest-Starters 240/Points_Table.cpp
+./CodeChef/Contest-Starters 241
+./CodeChef/Contest-Starters 241/.cph
+./CodeChef/Contest-Starters 241/.cph/.Cyclic_XOR.cpp_4b730469f3b3732f6c785f0d0d639963.prob
+./CodeChef/Contest-Starters 241/.cph/.Even_Sum.cpp_9fb9f87f3afb501c88d39b9690a912c9.prob
+./CodeChef/Contest-Starters 241/.cph/.No_3_Equal.cpp_8c798ed94de463bc241415e781d34393.prob
+./CodeChef/Contest-Starters 241/.cph/.Sum_Reduction.cpp_d32c7681b5f544922a19f0eaaed91028.prob
+./CodeChef/Contest-Starters 241/Cyclic_XOR.cpp
+./CodeChef/Contest-Starters 241/Even_Sum.cpp
+./CodeChef/Contest-Starters 241/No_3_Equal.cpp
+./CodeChef/Contest-Starters 241/output
+./CodeChef/Contest-Starters 241/output/Even_Sum.exe
+./CodeChef/Contest-Starters 241/Sum_Reduction.cpp
+./CodeChef/Contest-Starters 242
+./CodeChef/Contest-Starters 242/.cph
+./CodeChef/Contest-Starters 242/.cph/.Draft_Picks.cpp_7aee524ce2978a26750a8c9bde4d1aba.prob
+./CodeChef/Contest-Starters 242/.cph/.Early_Certificates.cpp_52d4f2ec42a10c280962514a4f4f52e8.prob
+./CodeChef/Contest-Starters 242/.cph/.Eventually_Equal.cpp_4a3a34474da2893aa640f9d5591342a3.prob
+./CodeChef/Contest-Starters 242/.cph/.Seated_Together.cpp_2e813add6170ff3df308d5abf88e4f6c.prob
+./CodeChef/Contest-Starters 242/Draft_Picks.cpp
+./CodeChef/Contest-Starters 242/Early_Certificates.cpp
+./CodeChef/Contest-Starters 242/Eventually_Equal.cpp
+./CodeChef/Contest-Starters 242/Seated_Together.cpp
+./CodeChef/Contest-Starters 243
+./CodeChef/Contest-Starters 243/.cph
+./CodeChef/Contest-Starters 243/.cph/.GCD_Arrays_Easy.cpp_e2963203a61a75d66ee91f2f8399356b.prob
+./CodeChef/Contest-Starters 243/.cph/.Interesting_Match.cpp_4ad812c44a3454f7c1453a6c9d850f4d.prob
+./CodeChef/Contest-Starters 243/.cph/.Lose_Less.cpp_1d11a2985bb057c63241e16a398dd6ed.prob
+./CodeChef/Contest-Starters 243/.cph/.OR_Operations.cpp_e3a16b661371760c77cac4279907a949.prob
+./CodeChef/Contest-Starters 243/.cph/.Starved_for_Seating.cpp_16ae8f33834e175b853e901a0a82a7e6.prob
+./CodeChef/Contest-Starters 243/GCD_Arrays_Easy.cpp
+./CodeChef/Contest-Starters 243/he.cpp
+./CodeChef/Contest-Starters 243/Interesting_Match.cpp
+./CodeChef/Contest-Starters 243/Lose_Less.cpp
+./CodeChef/Contest-Starters 243/OR_Operations.cpp
+./CodeChef/Contest-Starters 243/Starved_for_Seating.cpp
+./CodeChef/Contest-Starters 244
+./CodeChef/Contest-Starters 244/.cph
+./CodeChef/Contest-Starters 244/.cph/.AND_OR_Conversion_1.cpp_216a0808de30cf6d995be2ae43ea6a2f.prob
+./CodeChef/Contest-Starters 244/.cph/.AND_OR_Conversion_2.cpp_da54d79252b5fc889f4b81204b092dcf.prob
+./CodeChef/Contest-Starters 244/.cph/.Carrot_Collection.cpp_c813b9ca2853730c09da10a03f1c2219.prob
+./CodeChef/Contest-Starters 244/.cph/.Dividing_by_2.cpp_224622d8ba9b169db3f75839f41c4d1d.prob
+./CodeChef/Contest-Starters 244/.cph/.Passing_Chain.cpp_f577d42e3c0d264a3bc6ba097424b9a8.prob
+./CodeChef/Contest-Starters 244/AND_OR_Conversion_1.cpp
+./CodeChef/Contest-Starters 244/AND_OR_Conversion_2.cpp
+./CodeChef/Contest-Starters 244/Carrot_Collection.cpp
+./CodeChef/Contest-Starters 244/Dividing_by_2.cpp
+./CodeChef/Contest-Starters 244/Passing_Chain.cpp
+./CodeChef/Contest-Starters 245
+./CodeChef/Contest-Starters 245/.cph
+./CodeChef/Contest-Starters 245/.cph/.Amazing_Auction.cpp_ef59d6a38ec6936a31258979f7f53b14.prob
+./CodeChef/Contest-Starters 245/.cph/.Cooling_Conundrum.cpp_913cfc82d75127e570eeffcc8dca73ec.prob
+./CodeChef/Contest-Starters 245/.cph/.Equivalent_Exchange.cpp_b979f6e497cc79eb12764910a8cf5ba5.prob
+./CodeChef/Contest-Starters 245/.cph/.Not_Divisible.cpp_b10b98b4a2d85c66d1d87adbf115d586.prob
+./CodeChef/Contest-Starters 245/.cph/.Triple_Threat.cpp_2913ac4e785f6b9d478fa1c6d5450aad.prob
+./CodeChef/Contest-Starters 245/Amazing_Auction.cpp
+./CodeChef/Contest-Starters 245/Cooling_Conundrum.cpp
+./CodeChef/Contest-Starters 245/Equivalent_Exchange.cpp
+./CodeChef/Contest-Starters 245/Not_Divisible.cpp
+./CodeChef/Contest-Starters 245/Triple_Threat.cpp
+./CodeChef/Contest-Starters 246
+./CodeChef/Contest-Starters 246/.cph
+./CodeChef/Contest-Starters 246/.cph/.Plant.cpp_595ebcf0393eea4d50d1170bd5170b15.prob
+./CodeChef/Contest-Starters 246/.cph/.Waiting_Easy.cpp_c2edf3c671706aec8485e7e1065c18c3.prob
+./CodeChef/Contest-Starters 246/.cph/.Waiting_Hard.cpp_f7cada46bd7d509163fb9ab07a9028bd.prob
+./CodeChef/Contest-Starters 246/.cph/.Waiting_hard_upsolve.cpp_82930873345e138041e0b3223aa121b6.prob
+./CodeChef/Contest-Starters 246/Plant.cpp
+./CodeChef/Contest-Starters 246/Waiting_Easy.cpp
+./CodeChef/Contest-Starters 246/Waiting_Hard.cpp
+./CodeChef/Contest-Starters 246/Waiting_hard_upsolve.cpp
+./CodeChef/Contest-Starters 247
+./CodeChef/Contest-Starters 247/.cph
+./CodeChef/Contest-Starters 247/.cph/.Alternating_Array.cpp_65d177e40f0cc3ad62cdf2e242a95734.prob
+./CodeChef/Contest-Starters 247/.cph/.Conveyor_Belt.cpp_381564e0d2a3e014a0d672a89c04f023.prob
+./CodeChef/Contest-Starters 247/.cph/.Fair_Flipping_Easy.cpp_9dd47114bfac05e1f8ae65ddcb7448a3.prob
+./CodeChef/Contest-Starters 247/.cph/.Substring_Shift.cpp_527be1c744f6e10fdc32a32164d8f239.prob
+./CodeChef/Contest-Starters 247/Alternating_Array.cpp
+./CodeChef/Contest-Starters 247/Conveyor_Belt.cpp
+./CodeChef/Contest-Starters 247/Fair_Flipping_Easy.cpp
+./CodeChef/Contest-Starters 247/Substring_Shift.cpp
+./CodeChef/Contest-Starters 248
+./CodeChef/Contest-Starters 248/.cph
+./CodeChef/Contest-Starters 248/.cph/.Average_Survival.cpp_b6d68c92677919e743bbb9302df8ab8b.prob
+./CodeChef/Contest-Starters 248/.cph/.Pass.cpp_861bb22f17a9f4a64ca5e47c7545acdb.prob
+./CodeChef/Contest-Starters 248/Average_Survival.cpp
+./CodeChef/Contest-Starters 248/Pass.cpp
+./CodeChef/Contest-starters 251
+./CodeChef/Contest-starters 251/.cph
+./CodeChef/Contest-starters 251/.cph/.Binary_Split.cpp_57739d951258f06552f7c9592a31e1c8.prob
+./CodeChef/Contest-starters 251/.cph/.Bus_Rows.cpp_f5313ad8cf764bb964d1a4edeeff3445.prob
+./CodeChef/Contest-starters 251/.cph/.Chocolate_Game.cpp_2b5e146f402f963dd84a2787cb94a534.prob
+./CodeChef/Contest-starters 251/.cph/.Make_Distinct.cpp_cad9edadef0de07a70462aa6757ceba5.prob
+./CodeChef/Contest-starters 251/.cph/.Make_Multiple.cpp_6ea0c035c99a8682d217b94446cc3544.prob
+./CodeChef/Contest-starters 251/Binary_Split.cpp
+./CodeChef/Contest-starters 251/Bus_Rows.cpp
+./CodeChef/Contest-starters 251/Chocolate_Game.cpp
+./CodeChef/Contest-starters 251/Make_Distinct.cpp
+./CodeChef/Contest-starters 251/Make_Multiple.cpp
+./CodeChef/Contest-starters 252
+./CodeChef/Contest-starters 252/.cph
+./CodeChef/Contest-starters 252/.cph/.Mex_and_Max.cpp_380e447f1f6190756e9a82daafa3b34b.prob
+./CodeChef/Contest-starters 252/.cph/.Mirror_Swap.cpp_f7fc914732b3b10b147ac5c59f7ec162.prob
+./CodeChef/Contest-starters 252/.cph/.Modify_and_Subtract.cpp_edd2417af568d6d5200c54dde3d743f9.prob
+./CodeChef/Contest-starters 252/.cph/.Odd_Even.cpp_1f4f7898358b6ceb2c1bfd94da14d5f2.prob
+./CodeChef/Contest-starters 252/.cph/.Skip_one.cpp_94eba93f9c6c07087409a3043cf99c58.prob
+./CodeChef/Contest-starters 252/Mex_and_Max.cpp
+./CodeChef/Contest-starters 252/Mirror_Swap.cpp
+./CodeChef/Contest-starters 252/Modify_and_Subtract.cpp
+./CodeChef/Contest-starters 252/Odd_Even.cpp
+./CodeChef/Contest-starters 252/Skip_one.cpp
+./CodeChef/Contest-starters 253
+./CodeChef/Contest-starters 253/.cph
+./CodeChef/Contest-starters 253/.cph/.Difference_Sorting.cpp_6702efa77c327ef84872de2dd92f66bf.prob
+./CodeChef/Contest-starters 253/.cph/.Flower_Reversal.cpp_d298e8c8d5dfb41ea2a3959d0c0daf7c.prob
+./CodeChef/Contest-starters 253/.cph/.Grid_Jump.cpp_ecef1302aa6a40c0ac4917149e7cca3f.prob
+./CodeChef/Contest-starters 253/.cph/.Posh_Shopping.cpp_c1a3e6faf1c29b0f60ec00883c96a59c.prob
+./CodeChef/Contest-starters 253/Difference_Sorting.cpp
+./CodeChef/Contest-starters 253/Flower_Reversal.cpp
+./CodeChef/Contest-starters 253/Grid_Jump.cpp
+./CodeChef/Contest-starters 253/Posh_Shopping.cpp
+./CodeChef/Contest-starters 254
+./CodeChef/Contest-starters 254/.cph
+./CodeChef/Contest-starters 254/.cph/.Alternate_Adding.cpp_26d29430e0e3feaad710c9306f5f2e3e.prob
+./CodeChef/Contest-starters 254/.cph/.Good_Subset_Easy.cpp_5c73ee78fdda9906db3fc00f3c62e316.prob
+./CodeChef/Contest-starters 254/.cph/.Maximum_Sum.cpp_d5c7ce67d132634de4db4a38c0bb59e2.prob
+./CodeChef/Contest-starters 254/.cph/.Three_Player_Game.cpp_be874a59faee22e723450187a3a8899c.prob
+./CodeChef/Contest-starters 254/Alternate_Adding.cpp
+./CodeChef/Contest-starters 254/Good_Subset_Easy.cpp
+./CodeChef/Contest-starters 254/Maximum_Sum.cpp
+./CodeChef/Contest-starters 254/Three_Player_Game.cpp
+./CodeChef/Contest-starters 255
+./CodeChef/Contest-starters 255/.cph
+./CodeChef/Contest-starters 255/.cph/.Additive_Dissonance.cpp_75e4f72a52990e829fdd9e80d97aa510.prob
+./CodeChef/Contest-starters 255/.cph/.Coin_Mining.cpp_c5c876eee56a46b83651110ad475bd21.prob
+./CodeChef/Contest-starters 255/.cph/.Monotone_Median.cpp_c231a52314ec3371c1d774f47a5335af.prob
+./CodeChef/Contest-starters 255/.cph/.Unequal_Shuffle.cpp_3dcf7115b4797de1254f92290c14c5b6.prob
+./CodeChef/Contest-starters 255/Additive_Dissonance.cpp
+./CodeChef/Contest-starters 255/Coin_Mining.cpp
+./CodeChef/Contest-starters 255/Monotone_Median.cpp
+./CodeChef/Contest-starters 255/Unequal_Shuffle.cpp
+./CodeChef/Contest-starters 256
+./CodeChef/Contest-starters 256/.cph
+./CodeChef/Contest-starters 256/.cph/.Far_Swapping_Ver_1.cpp_530564438ccb2ca40e396dcb47897044.prob
+./CodeChef/Contest-starters 256/.cph/.Far_Swapping_Ver_2.cpp_746d58ce77c4ad327b4422daad5f0eea.prob
+./CodeChef/Contest-starters 256/.cph/.Red_and_Blue_Elements.cpp_2f7d33d9bb2d30b0814686b67122af2a.prob
+./CodeChef/Contest-starters 256/.cph/.Transfer.cpp_f34df4ff16573a1ca54e523d712d8583.prob
+./CodeChef/Contest-starters 256/Far_Swapping_Ver_1.cpp
+./CodeChef/Contest-starters 256/Far_Swapping_Ver_2.cpp
+./CodeChef/Contest-starters 256/Red_and_Blue_Elements.cpp
+./CodeChef/Contest-starters 256/Transfer.cpp
+./CodeChef/Contest-starters 257
+./CodeChef/Contest-starters 257/.cph
+./CodeChef/Contest-starters 257/.cph/.Fall_Prevention.cpp_4a9ee25ba3c52bc16f0e77ae5a480906.prob
+./CodeChef/Contest-starters 257/.cph/.Pigeon_Attack.cpp_f021e3754c1fc4afa1e96d47b6bcab1f.prob
+./CodeChef/Contest-starters 257/Fall_Prevention.cpp
+./CodeChef/Contest-starters 257/Pigeon_Attack.cpp
+./CodeChef/Contest-starters 258
+./CodeChef/Contest-starters 258/.cph
+./CodeChef/Contest-starters 258/.cph/.Chocolate_Cutting.cpp_b30ff2d8f1b9b0042658ea13262863cf.prob
+./CodeChef/Contest-starters 258/.cph/.MEX_Game_Easy.cpp_de9b840c35b1a2eceb9fc64b4e5e5875.prob
+./CodeChef/Contest-starters 258/.cph/.Seating.cpp_d4d40dd33aed3a8361ede7790a32f608.prob
+./CodeChef/Contest-starters 258/.cph/.Staircase_Edits.cpp_0d283e0f517e98f609b850e5726954db.prob
+./CodeChef/Contest-starters 258/Chocolate_Cutting.cpp
+./CodeChef/Contest-starters 258/MEX_Game_Easy.cpp
+./CodeChef/Contest-starters 258/Seating.cpp
+./CodeChef/Contest-starters 258/Staircase_Edits.cpp
+./CodeChef/Contest-starters 259
+./CodeChef/Contest-starters 259/.cph
+./CodeChef/Contest-starters 259/.cph/.One_Wrong_Step.cpp_7e6a7436bdf518597e6edd113f02ac9e.prob
+./CodeChef/Contest-starters 259/.cph/.Typing_World.cpp_0c3a77bd43d3e8815357a4b8c928d1e3.prob
+./CodeChef/Contest-starters 259/One_Wrong_Step.cpp
+./CodeChef/Contest-starters 259/Typing_World.cpp
+./CodeChef/Contest-starters 262
+./CodeChef/Contest-starters 262/.cph
+./CodeChef/Contest-starters 262/.cph/.Alarmmm.cpp_07c77576de92d9c8efc534b71aa1b10e.prob
+./CodeChef/Contest-starters 262/.cph/.Equalizer.cpp_ba41773df84872262144eb576f33a616.prob
+./CodeChef/Contest-starters 262/Alarmmm.cpp
+./CodeChef/Contest-starters 262/Equalizer.cpp
+./CodeChef/Contest-starters 263
+./CodeChef/Contest-starters 263/.cph
+./CodeChef/Contest-starters 263/.cph/.Even_the_Odds.cpp_6f0ba79ca82ab91bd47b0d5541904685.prob
+./CodeChef/Contest-starters 263/.cph/.Recangle_Covering.cpp_6c3ba4067e746eb91ed8e476803c0408.prob
+./CodeChef/Contest-starters 263/Even_the_Odds.cpp
+./CodeChef/Contest-starters 263/Recangle_Covering.cpp
+./CodeChef/Contest_starters 349
+./CodeChef/Contest_starters 349/.cph
+./CodeChef/Contest_starters 349/.cph/.Up_Down_Palindrome.cpp_2f2ca1ba1e5213e64677362429647784.prob
+./CodeChef/Contest_starters 349/.cph/.Valley_Flattening.cpp_763715f5174bedc3200bd2917834a8c8.prob
+./CodeChef/Contest_starters 349/Up_Down_Palindrome.cpp
+./CodeChef/Contest_starters 349/Valley_Flattening.cpp
+./Codeforces
+./Codeforces/Codeforces Round 1103 (Div. 3)
+./Codeforces/Codeforces Round 1103 (Div. 3)/.cph
+./Codeforces/Codeforces Round 1103 (Div. 3)/.cph/.A_Games_on_the_Train.cpp_a33da191b8dea871c77c9f9a1e7a17ac.prob
+./Codeforces/Codeforces Round 1103 (Div. 3)/.cph/.B_Tatar_TV_Show.cpp_6644a19726f670227127ff44e8d2fe93.prob
+./Codeforces/Codeforces Round 1103 (Div. 3)/.cph/.C_Omsk_Programmers.cpp_5ef93eb42d2eb438f507273c1104f3cf.prob
+./Codeforces/Codeforces Round 1103 (Div. 3)/A_Games_on_the_Train.cpp
+./Codeforces/Codeforces Round 1103 (Div. 3)/B_Tatar_TV_Show.cpp
+./Codeforces/Codeforces Round 1103 (Div. 3)/C_Omsk_Programmers.cpp
+./Codeforces/Codeforces Round 1107 (Div. 2)
+./Codeforces/Codeforces Round 1107 (Div. 2)/.cph
+./Codeforces/Codeforces Round 1107 (Div. 2)/.cph/.A_Bigrams.cpp_37fc2b720040713413baeb523c995238.prob
+./Codeforces/Codeforces Round 1107 (Div. 2)/.cph/.B_Predominant_Frequency_Division.cpp_e4e9c50664be83c390b19254b9e0c796.prob
+./Codeforces/Codeforces Round 1107 (Div. 2)/A_Bigrams.cpp
+./Codeforces/Codeforces Round 1107 (Div. 2)/B_Predominant_Frequency_Division.cpp
+./Codeforces/Codeforces Round 1107 (Div. 3)
+./Codeforces/Codeforces Round 1107 (Div. 3)/.cph
+./Codeforces/Codeforces Round 1107 (Div. 3)/.cph/.A_Divide_and_Conquer.cpp_f5e89c6cea42a689c2680777fae7e9eb.prob
+./Codeforces/Codeforces Round 1107 (Div. 3)/.cph/.B_Good_times_Good_times.cpp_cc1d96e01481f1315c8ead2db50fe99d.prob
+./Codeforces/Codeforces Round 1107 (Div. 3)/.cph/.C_RemovevomeR.cpp_cb76d2f65e000c597ad79f56aff5d96a.prob
+./Codeforces/Codeforces Round 1107 (Div. 3)/.cph/.D_An_Alternative_Way.cpp_1109c9bef4182c2a05f8890e44c1222f.prob
+./Codeforces/Codeforces Round 1107 (Div. 3)/.cph/.F_A_Bit_Odd.cpp_eec3c807baad081d69b138ff1fdbd846.prob
+./Codeforces/Codeforces Round 1107 (Div. 3)/A_Divide_and_Conquer.cpp
+./Codeforces/Codeforces Round 1107 (Div. 3)/B_Good_times_Good_times.cpp
+./Codeforces/Codeforces Round 1107 (Div. 3)/C_RemovevomeR.cpp
+./Codeforces/Codeforces Round 1107 (Div. 3)/D_An_Alternative_Way.cpp
+./Codeforces/Codeforces Round 1107 (Div. 3)/F_A_Bit_Odd.cpp
+./Codeforces/Codeforces Round 1108 (Div.2)
+./Codeforces/Codeforces Round 1108 (Div.2)/.cph
+./Codeforces/Codeforces Round 1108 (Div.2)/.cph/.A_farmpiggie_and_Subset_Sum.cpp_0146c4fa5dc3adfbbb0df23bf4a6cc53.prob
+./Codeforces/Codeforces Round 1108 (Div.2)/A_farmpiggie_and_Subset_Sum.cpp
+./Codeforces/Codeforces Round 1109(Div. 3)
+./Codeforces/Codeforces Round 1109(Div. 3)/.cph
+./Codeforces/Codeforces Round 1109(Div. 3)/.cph/.A_Iskander_and_Drawings.cpp_ea8a756571e0b8795d2720b08ad1974b.prob
+./Codeforces/Codeforces Round 1109(Div. 3)/.cph/.B_Nikita_and_Books.cpp_bdb83201a1ace6bff39a19fa6bc4fd8d.prob
+./Codeforces/Codeforces Round 1109(Div. 3)/.cph/.C_Stepan_and_Permutation.cpp_39b92be754bd63cb601c6a2c8c6433ff.prob
+./Codeforces/Codeforces Round 1109(Div. 3)/.cph/.D_Yaroslav_and_Productivity.cpp_3f287a43f90b661269081dd394fc1713.prob
+./Codeforces/Codeforces Round 1109(Div. 3)/A_Iskander_and_Drawings.cpp
+./Codeforces/Codeforces Round 1109(Div. 3)/B_Nikita_and_Books.cpp
+./Codeforces/Codeforces Round 1109(Div. 3)/C_Stepan_and_Permutation.cpp
+./Codeforces/Codeforces Round 1109(Div. 3)/D_Yaroslav_and_Productivity.cpp
+./Codeforces/Codeforces Round 1112 (Div. 2)
+./Codeforces/Codeforces Round 1112 (Div. 2)/.cph
+./Codeforces/Codeforces Round 1112 (Div. 2)/.cph/.A_Threshold_Movement.cpp_f71c626385a83f8b3d728f9f66fb2811.prob
+./Codeforces/Codeforces Round 1112 (Div. 2)/.cph/.B_String_Construction.cpp_0b7ae471154ffacff01fc7bb2a1db5be.prob
+./Codeforces/Codeforces Round 1112 (Div. 2)/A_Threshold_Movement.cpp
+./Codeforces/Codeforces Round 1112 (Div. 2)/B_String_Construction.cpp
+./Codeforces/Codeforces Round 1113 (Div. 2)
+./Codeforces/Codeforces Round 1113 (Div. 2)/.cph
+./Codeforces/Codeforces Round 1113 (Div. 2)/.cph/.A_You_Delete_I_Delete.cpp_8a57aaa488484e9b266b24ec56ef7275.prob
+./Codeforces/Codeforces Round 1113 (Div. 2)/.cph/.B_Merge_to_Match.cpp_a0c063ea01ead52c3fe13ee8777b7aa8.prob
+./Codeforces/Codeforces Round 1113 (Div. 2)/.cph/.C_Maximize_the_Score.cpp_189f3e0d5c5992c22f8e8b3d5f8c8129.prob
+./Codeforces/Codeforces Round 1113 (Div. 2)/A_You_Delete_I_Delete.cpp
+./Codeforces/Codeforces Round 1113 (Div. 2)/B_Merge_to_Match.cpp
+./Codeforces/Codeforces Round 1113 (Div. 2)/C_Maximize_the_Score.cpp
+./Codeforces/Codeforces Round 1113 (Div. 2)/output
+./Codeforces/Codeforces Round 1113 (Div. 2)/output/C_Maximize_the_Score.exe
+./Codeforces/Codeforces Round 1114 (Div. 3)
+./Codeforces/Codeforces Round 1114 (Div. 3)/.cph
+./Codeforces/Codeforces Round 1114 (Div. 3)/.cph/.A_Riptide.cpp_702a36c797532096d9d031111c182bd3.prob
+./Codeforces/Codeforces Round 1114 (Div. 3)/.cph/.B_Evanescent.cpp_1468ef4e07eebde6e5ec438e48f3d3dd.prob
+./Codeforces/Codeforces Round 1114 (Div. 3)/.cph/.C_1_Marenol_easy_version.cpp_c92d29d8e3c9200361fbb138d041048b.prob
+./Codeforces/Codeforces Round 1114 (Div. 3)/A_Riptide.cpp
+./Codeforces/Codeforces Round 1114 (Div. 3)/B_Evanescent.cpp
+./Codeforces/Codeforces Round 1114 (Div. 3)/C_1_Marenol_easy_version.cpp
+./Codeforces/Codeforces Round 1115 (Div. 2)
+./Codeforces/Codeforces Round 1115 (Div. 2)/.cph
+./Codeforces/Codeforces Round 1115 (Div. 2)/.cph/.A_Boss_Fight.cpp_522bfc5cced016906b1c4872e4bed7f3.prob
+./Codeforces/Codeforces Round 1115 (Div. 2)/.cph/.B_Always_Changing.cpp_0e3b156948e85588be3fc5b586091358.prob
+./Codeforces/Codeforces Round 1115 (Div. 2)/A_Boss_Fight.cpp
+./Codeforces/Codeforces Round 1115 (Div. 2)/B_Always_Changing.cpp
+./Codeforces/Codeforces Round 1117 (Div. 2)
+./Codeforces/Codeforces Round 1117 (Div. 2)/.cph
+./Codeforces/Codeforces Round 1117 (Div. 2)/.cph/.A_Creating_Abbreviations.cpp_a9055f243551a32addf0240e2b0e5ef6.prob
+./Codeforces/Codeforces Round 1117 (Div. 2)/.cph/.B_Gigantomachy.cpp_e2f2de26517414f3910cd003aab8bc83.prob
+./Codeforces/Codeforces Round 1117 (Div. 2)/A_Creating_Abbreviations.cpp
+./Codeforces/Codeforces Round 1117 (Div. 2)/B_Gigantomachy.cpp
+./Codeforces/Codeforces Round 1118 (Div. 2)
+./Codeforces/Codeforces Round 1118 (Div. 2)/.cph
+./Codeforces/Codeforces Round 1118 (Div. 2)/.cph/.A_Odd_Eraser.cpp_cc2a4907fe771adc5481bd722c614de0.prob
+./Codeforces/Codeforces Round 1118 (Div. 2)/.cph/.B_1_Carrot_Chopdown_Easy_Version.cpp_b4770640b1fd6831c509c8e25b0d7e1b.prob
+./Codeforces/Codeforces Round 1118 (Div. 2)/.cph/.C_Far_Cities.cpp_253472bae35a43cf23e794b48780634a.prob
+./Codeforces/Codeforces Round 1118 (Div. 2)/A_Odd_Eraser.cpp
+./Codeforces/Codeforces Round 1118 (Div. 2)/B_1_Carrot_Chopdown_Easy_Version.cpp
+./Codeforces/Codeforces Round 1118 (Div. 2)/C_Far_Cities.cpp
+./Codeforces/Codeforces Round 1119 (Div. 3)
+./Codeforces/Codeforces Round 1119 (Div. 3)/.cph
+./Codeforces/Codeforces Round 1119 (Div. 3)/.cph/.A_Moo_Language_School.cpp_96c6a16ddbb42b6e1cb17020828016e5.prob
+./Codeforces/Codeforces Round 1119 (Div. 3)/.cph/.B_Minus_Two.cpp_da48d7c9be9545e5733205706844406c.prob
+./Codeforces/Codeforces Round 1119 (Div. 3)/.cph/.C_101.cpp_23d065346677f581cab1d993aa008f94.prob
+./Codeforces/Codeforces Round 1119 (Div. 3)/.cph/.D_MEX_Multiset.cpp_6833d71cbe9e4ba58b8fb3344446a814.prob
+./Codeforces/Codeforces Round 1119 (Div. 3)/A_Moo_Language_School.cpp
+./Codeforces/Codeforces Round 1119 (Div. 3)/B_Minus_Two.cpp
+./Codeforces/Codeforces Round 1119 (Div. 3)/C_101.cpp
+./Codeforces/Codeforces Round 1119 (Div. 3)/D_MEX_Multiset.cpp
+./Codeforces/Codeforces Round 1120 (Div. 2)
+./Codeforces/Codeforces Round 1120 (Div. 2)/.cph
+./Codeforces/Codeforces Round 1120 (Div. 2)/.cph/.A_Min_Max_Game.cpp_19034b2c81a4a822309fa98a3d7a0fae.prob
+./Codeforces/Codeforces Round 1120 (Div. 2)/.cph/.C_1_Floor_of_MEX_Easy_Version.cpp_34b70c39e7cff429d8bf73147d6f641b.prob
+./Codeforces/Codeforces Round 1120 (Div. 2)/A_Min_Max_Game.cpp
+./Codeforces/Codeforces Round 1120 (Div. 2)/C_1_Floor_of_MEX_Easy_Version.cpp
+./Codeforces/Codeforces Round 1124 (Div. 2)
+./Codeforces/Codeforces Round 1124 (Div. 2)/.cph
+./Codeforces/Codeforces Round 1124 (Div. 2)/.cph/.A_SauSaGe_Bank.cpp_7b126e6b541e7f3ae8d698ab981eebff.prob
+./Codeforces/Codeforces Round 1124 (Div. 2)/A_SauSaGe_Bank.cpp
+./Codeforces/Codeforces Round 1126 (Div. 2)
+./Codeforces/Codeforces Round 1126 (Div. 2)/.cph
+./Codeforces/Codeforces Round 1126 (Div. 2)/.cph/.A_Robot_Odd_Moves.cpp_584281c9c664ea10d3e4c5171ab5baea.prob
+./Codeforces/Codeforces Round 1126 (Div. 2)/.cph/.B_MEX_Game.cpp_64eb36cba5bf671d7e6d66df1587c58c.prob
+./Codeforces/Codeforces Round 1126 (Div. 2)/A_Robot_Odd_Moves.cpp
+./Codeforces/Codeforces Round 1126 (Div. 2)/B_MEX_Game.cpp
+./Codeforces/Codeforces Round 1129 (Div. 2)
+./Codeforces/Codeforces Round 1129 (Div. 2)/.cph
+./Codeforces/Codeforces Round 1129 (Div. 2)/.cph/.A_Subset_Selecting.cpp_15a4c5e2236bcbd28d83600f1b1dd190.prob
+./Codeforces/Codeforces Round 1129 (Div. 2)/A_Subset_Selecting.cpp
+./Codeforces/Educational Codeforces Round 194 (Rated for Div. 2)
+./Codeforces/Educational Codeforces Round 194 (Rated for Div. 2)/.cph
+./Codeforces/Educational Codeforces Round 194 (Rated for Div. 2)/.cph/.A_Monocarp_s_Contest.cpp_0b03ba7ab83bccf342c6290492575d68.prob
+./Codeforces/Educational Codeforces Round 194 (Rated for Div. 2)/.cph/.B_Monocarp_and_Projects.cpp_f0ab798a7af1cefeb5ae7502e4c9584c.prob
+./Codeforces/Educational Codeforces Round 194 (Rated for Div. 2)/.cph/.C_Maximize_XOR_Minimize_Operations.cpp_88987987b05c7bc1968588adeb8c2cf0.prob
+./Codeforces/Educational Codeforces Round 194 (Rated for Div. 2)/A_Monocarp_s_Contest.cpp
+./Codeforces/Educational Codeforces Round 194 (Rated for Div. 2)/B_Monocarp_and_Projects.cpp
+./Codeforces/Educational Codeforces Round 194 (Rated for Div. 2)/C_Maximize_XOR_Minimize_Operations.cpp
+./Codeforces/Educational Codeforces Round 194 (Rated for Div. 2)/dummy.cpp
+./Codeforces/SpectralCup 2026 Round 3 (Codeforces Round 1110, Div. 1 + Div. 2)
+./Codeforces/SpectralCup 2026 Round 3 (Codeforces Round 1110, Div. 1 + Div. 2)/.cph
+./Codeforces/SpectralCup 2026 Round 3 (Codeforces Round 1110, Div. 1 + Div. 2)/.cph/.A_Who_Watches_the_Watchpig.cpp_996faf986e96be9bc29a06450335e145.prob
+./Codeforces/SpectralCup 2026 Round 3 (Codeforces Round 1110, Div. 1 + Div. 2)/.cph/.B_Delete_and_Concatenate.cpp_69fe60090180c5fdda0b850f9d2768d7.prob
+./Codeforces/SpectralCup 2026 Round 3 (Codeforces Round 1110, Div. 1 + Div. 2)/.cph/.C_MEXOR.cpp_91fbe185637d291f5e26658d02aa363e.prob
+./Codeforces/SpectralCup 2026 Round 3 (Codeforces Round 1110, Div. 1 + Div. 2)/A_Who_Watches_the_Watchpig.cpp
+./Codeforces/SpectralCup 2026 Round 3 (Codeforces Round 1110, Div. 1 + Div. 2)/B_Delete_and_Concatenate.cpp
+./Codeforces/SpectralCup 2026 Round 3 (Codeforces Round 1110, Div. 1 + Div. 2)/C_MEXOR.cpp
+./Codeforces/WorldQuant Round 1 (Codeforces Round 1128, Div. 1 + Div. 2)
+./Codeforces/WorldQuant Round 1 (Codeforces Round 1128, Div. 1 + Div. 2)/.cph
+./Codeforces/WorldQuant Round 1 (Codeforces Round 1128, Div. 1 + Div. 2)/.cph/.A_Hey_It_s_Me_Souvlakity.cpp_e3d40dfb7fa9ba5991a949ae5dc972a9.prob
+./Codeforces/WorldQuant Round 1 (Codeforces Round 1128, Div. 1 + Div. 2)/.cph/.B_What_s_the_Capital_of_France.cpp_9253f73aaf0771ef2b29a4f604f52d1d.prob
+./Codeforces/WorldQuant Round 1 (Codeforces Round 1128, Div. 1 + Div. 2)/A_Hey_It_s_Me_Souvlakity.cpp
+./Codeforces/WorldQuant Round 1 (Codeforces Round 1128, Div. 1 + Div. 2)/B_What_s_the_Capital_of_France.cpp
+./Codeforces/WorldQuant Round 1 (Codeforces Round 1128, Div. 1 + Div. 2)/hey.cpp
+./CPP STL
+./CPP STL/Pair
+./CPP STL/Pair/.cph
+./CPP STL/Pair/.cph/.01_Pair.cpp_61a715864ae4b40d0fc21b7c8bd50d36.prob
+./CPP STL/Pair/.cph/.02_Swap.cpp_525624d4f0f242bf16871acba4ad32b1.prob
+./CPP STL/Pair/.cph/.03_Vector.cpp_358881dff13077554bb4c4535545e6c6.prob
+./CPP STL/Pair/01_Pair.cpp
+./CPP STL/Pair/02_Swap.cpp
+./CPP STL/Pair/03_Vector.cpp
+./folder-structure.txt
+./ITMO Academy pilot course
+./ITMO Academy pilot course/Binary Search
+./ITMO Academy pilot course/Binary Search/Step1
+./ITMO Academy pilot course/Binary Search/Step1/.cph
+./ITMO Academy pilot course/Binary Search/Step1/A_Binary_Search.cpp
+./ITMO Academy pilot course/Binary Search/Step1/B_Closest_to_the_Left.cpp
+./ITMO Academy pilot course/Binary Search/Step1/C_Closest_to_the_Right.cpp
+./ITMO Academy pilot course/Binary Search/Step1/D_Fast_search.cpp
+./ITMO Academy pilot course/Binary Search/Step2
+./ITMO Academy pilot course/Binary Search/Step2/.cph
+./ITMO Academy pilot course/Binary Search/Step2/A_Packing_Rectangles.cpp
+./ITMO Academy pilot course/Binary Search/Step2/B_Ropes.cpp
+./ITMO Academy pilot course/Binary Search/Step2/C_Very_Easy_Task.cpp
+./ITMO Academy pilot course/Binary Search/Step2/D_Children_Holiday.cpp
+./ITMO Academy pilot course/Binary Search/Step2/E_Equation.cpp
+./ITMO Academy pilot course/Binary Search/Step2/F_String_Game.cpp
+./ITMO Academy pilot course/Binary Search/Step2/G_Student_Councils.cpp
+./ITMO Academy pilot course/Binary Search/Step2/H_Hamburgers.cpp
+./ITMO Academy pilot course/Binary Search/Step2/output
+./ITMO Academy pilot course/Binary Search/Step3
+./ITMO Academy pilot course/Binary Search/Step3/.cph
+./ITMO Academy pilot course/Binary Search/Step3/A_Get_together.cpp
+./New folder
+./Problem Solving Club
+./Problem Solving Club/Contest
+./Problem Solving Club/Contest/.cph
+./Problem Solving Club/Contest/.cph/.Cute_Substrings.cpp_1310e6897ddd2c007750bef0be8ac1e1.prob
+./Problem Solving Club/Speed contest
+./Problem Solving Club/Speed contest/Contest -10
+./Problem Solving Club/Speed contest/Contest -10/.cph
+./Problem Solving Club/Speed contest/Contest -10/A.cpp
+./Problem Solving Club/Speed contest/Contest -10/B.cpp
+./Problem Solving Club/Speed contest/Contest -10/C.cpp
+./Problem Solving Club/Speed contest/Contest -10/D.cpp
+./Problem Solving Club/Speed contest/Contest -10/E.cpp
+./Problem Solving Club/Speed contest/Contest 1
+./Problem Solving Club/Speed contest/Contest 1/.cph
+./Problem Solving Club/Speed contest/Contest 1/A - Competition of 4.cpp
+./Problem Solving Club/Speed contest/Contest 1/area.cpp
+./Problem Solving Club/Speed contest/Contest 1/B - Cake Baking.cpp
+./Problem Solving Club/Speed contest/Contest 1/C - Gem Bundles.cpp
+./Problem Solving Club/Speed contest/Contest 1/E - Add 1 or 3.cpp
+./Problem Solving Club/Speed contest/Contest 1/F - Best Seats.cpp
+./Problem Solving Club/Speed contest/Contest 2
+./Problem Solving Club/Speed contest/Contest 2/.cph
+./Problem Solving Club/Speed contest/Contest 2/A - Max Sixers.cpp
+./Problem Solving Club/Speed contest/Contest 2/B - Determine the Score.cpp
+./Problem Solving Club/Speed contest/Contest 2/C - Chef and Lockout Draws.cpp
+./Problem Solving Club/Speed contest/Contest 2/D - Make A and B equal.cpp
+./Problem Solving Club/Speed contest/Contest 2/F - Magical World.cpp
+./Problem Solving Club/Speed contest/Contest 5
+./Problem Solving Club/Speed contest/Contest 5/.cph
+./Problem Solving Club/Speed contest/Contest 5/1.cpp
+./Problem Solving Club/Speed contest/Contest 5/B.ticket.cpp
+./Problem Solving Club/Speed contest/Contest 5/Maximum Ones.cpp
+./Problem Solving Club/Speed contest/Contest 6
+./Problem Solving Club/Speed contest/Contest 6/.cph
+./Problem Solving Club/Speed contest/Contest 6/Dark night.cpp
+./Problem Solving Club/Speed contest/Contest 6/nugets.cpp
+./Problem Solving Club/Speed contest/Contest 6/product mystry.cpp
+./Problem Solving Club/Speed contest/Contest 6/Valentine.cpp
+./Problem Solving Club/Speed contest/Contest 7
+./Problem Solving Club/Speed contest/Contest 7/.cph
+./Problem Solving Club/Speed contest/Contest 7/Plus-Minus Split.cpp
+./Problem Solving Club/Speed contest/Contest 7/Score High.cpp
+./Problem Solving Club/Speed contest/Contest 7/Squid Game - Piggy Bank.cpp
+./Problem Solving Club/Speed contest/Contest 7/Wordle.cpp
+./Problem Solving Club/Speed contest/Contest 7/Zero Ones Equal One Zeros.cpp
+./Problem Solving Club/Speed contest/Contest 8
+./Problem Solving Club/Speed contest/Contest 8/.cph
+./Problem Solving Club/Speed contest/Contest 8/A.cpp
+./Problem Solving Club/Speed contest/Contest 8/B.cpp
+./Problem Solving Club/Speed contest/Contest 8/C.cpp
+./Problem Solving Club/Speed contest/Contest 8/D.cpp
+./Problem Solving Club/Speed contest/Contest 8/E.cpp
+./Problem Solving Club/Speed contest/Contest 9
+./Problem Solving Club/Speed contest/Contest 9/.cph
+./Problem Solving Club/Speed contest/Contest 9/A.cpp
+./Problem Solving Club/Speed contest/Contest 9/B.cpp
+./Problem Solving Club/Speed contest/Contest 9/C.cpp
+./Problem Solving Club/Speed contest/Contest 9/D.cpp
+./Problem Solving Club/Speed contest/Contest 9/E.cpp
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/.cph
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/.cph/.A_Biscuit_Generator.cpp_32377519443d31c91a97f73528e2f911.prob
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/.cph/.A_Buttons.cpp_f9b21ea24895eee1c430ef2bae71455b.prob
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/.cph/.A_Find_Multiple.cpp_c2bb14bb940a439f8c9625835b4ece50.prob
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/.cph/.A_GamingForces.cpp_3675dd200ec4d4e9c15c75c02b6e364b.prob
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/.cph/.A_Mahmoud_and_Ehab_and_the_MEX.cpp_05b83b3b5808fbddf487a3bf4437b83b.prob
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/.cph/.A_Twin_Permutations.cpp_5fac65a50c00a6b6fac12e1eff8214ef.prob
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/.cph/.B_Chemistry.cpp_093d886e998d0a45b83af7ef6dba509e.prob
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/.cph/.B_How_many.cpp_6d58c9afa712764d3e7390c89e60a89f.prob
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/.cph/.B_Minor_Change.cpp_3ac7b16dac2fa7a39a948de28ee1dc5a.prob
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/.cph/.B_Not_Found.cpp_be0f4b671a4454d36703d9f7c9a70910.prob
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/.cph/.C_Cypher.cpp_f787b5be55fe5d9ae4855f711af1db19.prob
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/.cph/.Increasing_Array.cpp_f62f76dcbc46503a667dd51d77b1907e.prob
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/.cph/.Missing_Number.cpp_81ead2148b37742cbd23554a350bead5.prob
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/A_Biscuit_Generator.cpp
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/A_Buttons.cpp
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/A_Find_Multiple.cpp
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/A_GamingForces.cpp
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/A_Mahmoud_and_Ehab_and_the_MEX.cpp
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/A_Twin_Permutations.cpp
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/B_Chemistry.cpp
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/B_How_many.cpp
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/B_Minor_Change.cpp
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/B_Not_Found.cpp
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/C_Cypher.cpp
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/Increasing_Array.cpp
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/Missing_Number.cpp
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/Week-1 Contest
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/Week-1 Contest/Codeforces
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/Week-1 Contest2
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/Week-1 Contest2/.cph
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/Week-1 Contest2/Cake_Discount.cpp
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/Week-1 Contest2/K_Median.cpp
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/Week-1 Contest2/Movie.cpp
+./Problem Solving Club/XPSC 08  Week-1 (Upsolving Class)/Week-1 Contest2/Problem Link
+./Problem Solving Club/XPSC 08 Week-2 (STL-1)
+./Problem Solving Club/XPSC 08 Week-2 (STL-1)/Contest -234 Codeshef
+./Problem Solving Club/XPSC 08 Week-2 (STL-1)/Contest -234 Codeshef/.cph
+./Problem Solving Club/XPSC 08 Week-2 (STL-1)/Contest -234 Codeshef/Bakery_Problem.cpp
+./Problem Solving Club/XPSC 08 Week-2 (STL-1)/Contest -234 Codeshef/Cooler.cpp
+./Problem Solving Club/XPSC 08 Week-2 (STL-1)/Contest -234 Codeshef/Non_Negative_Sum.cpp
+./Problem Solving Club/XPSC 08 Week-2 (STL-1)/Contest -234 Codeshef/Roller_Coaster.cpp
+./Problem Solving Club/XPSC 08 Week-2 (STL-1)/Problem Set
+./Problem Solving Club/XPSC 08 Week-2 (STL-1)/Problem Set/.cph
+./Problem Solving Club/XPSC 08 Week-2 (STL-1)/Problem Set/A_Indian_Summer.cpp
+./Problem Solving Club/XPSC 08 Week-2 (STL-1)/Problem Set/A_Make_it_White.cpp
+./Problem Solving Club/XPSC 08 Week-2 (STL-1)/Problem Set/A_Sereja_and_Dima.cpp
+./Problem Solving Club/XPSC 08 Week-2 (STL-1)/Problem Set/A_Strong_Password.cpp
+./Problem Solving Club/XPSC 08 Week-2 (STL-1)/Problem Set/A_Tom_Riddle_s_Diary.cpp
+./Problem Solving Club/XPSC 08 Week-2 (STL-1)/Problem Set/B_Chat_Order.cpp
+./Problem Solving Club/XPSC 08 Week-2 (STL-1)/Problem Set/B_Misha_and_Changing_Handles.cpp
+./Problem Solving Club/XPSC 08 Week-2 (STL-1)/Problem Set/B_Radio_Station.cpp
+./Problem Solving Club/XPSC 08 Week-2 (STL-1)/Problem Set/B_Remove_Prefix.cpp
+./Problem Solving Club/XPSC 08 Week-2 (STL-1)/Problem Set/B_Symmetric_Encoding.cpp
+./Problem Solving Club/XPSC 08 Week-2 (STL-1)/Problem Set/B_YetnotherrokenKeoard.cpp
+./Problem Solving Club/XPSC 08 Week-2 (STL-1)/Problem Set/C_Boxes_Packing.cpp
+./Problem Solving Club/XPSC 08 Week-2 (STL-1)/Problem Set/C_Registration_system.cpp
+./Problem Solving Club/XPSC 08 Week-2 (STL-1)/Problem Set/C_Word_Game.cpp
+./Problem Solving Club/XPSC 08 Week-2 (STL-1)/STL - 1
+./Problem Solving Club/XPSC 08 Week-2 (STL-1)/STL - 1/.cph
+./Problem Solving Club/XPSC 08 Week-2 (STL-1)/STL - 1/01_pair&tupple.cpp
+./Problem Solving Club/XPSC 08 Week-2 (STL-1)/STL - 1/02_Vector.cpp
+./Problem Solving Club/XPSC 08 Week-2 (STL-1)/STL - 1/03_deque.cpp
+./Problem Solving Club/XPSC 08 Week-2 (STL-1)/STL - 1/04_Comparator.cpp
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/.cph
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/.cph/.B_1_The_Strict_Teacher_Easy_Version.cpp_297ea6db59e26a158b738f6cdefc6248.prob
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/.cph/.B_2_The_Strict_Teacher_Hard_Version.cpp_ec86b4675c961a7236c8c853fd895ecc.prob
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/.cph/.B_Box_Fitting copy.cpp_f5569c46a78d8c18f053184723c75c80.prob
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/.cph/.B_Box_Fitting.cpp_94ffdaf76ee755087dc2091193f29906.prob
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/.cph/.B_Polycarp_Training.cpp_401e4dec831fd60119146f25b3d3615c.prob
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/.cph/.B_Sereja_and_Suffixes.cpp_fe14a68d58559eb47d36a0fdbab628cf.prob
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/.cph/.C_Berpizza.cpp_d524afab0f9ba4906bfae1e438b02d44.prob
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/.cph/.C_Dora_and_Search.cpp_e86a572ac74145ded59600f7e218e108.prob
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/.cph/.C_Numbers_on_Whiteboard.cpp_c7073d3d9c7b706e13b32d4e3915ccf2.prob
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/.cph/.C_Numeric_String_Template copy.cpp_fe36a7aa5f20249c4b9dbe2238c6d898.prob
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/.cph/.C_Numeric_String_Template.cpp_2654c4176f80fea5f874e809b3e6faa4.prob
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/.cph/.C_Train_and_Queries.cpp_e21df587224d7af03b9d500c8bce7fce.prob
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/.cph/.D_Epic_Transformation.cpp_38c544b28753d2783e086fbfcad25803.prob
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/.cph/.D_Matryoshkas copy.cpp_4ea479d5befc9a2a5961422a8652a7ac.prob
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/.cph/.D_Matryoshkas phitron.cpp_659de6d15393444c32d1adf4681c7b97.prob
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/.cph/.D_Matryoshkas.cpp_f9077f42bb1e7a9c6eda43ac754ab562.prob
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/.cph/.E_2_Letter_Strings.cpp_b68d86e82e781125e89604de3c7538ae.prob
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/B_1_The_Strict_Teacher_Easy_Version.cpp
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/B_2_The_Strict_Teacher_Hard_Version.cpp
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/B_Box_Fitting copy.cpp
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/B_Box_Fitting.cpp
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/B_Polycarp_Training.cpp
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/B_Sereja_and_Suffixes.cpp
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/Codeforces-contest
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/Codeforces-contest/.cph
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/Codeforces-contest/A_Koshary.cpp
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/Codeforces-contest/B_Party_Monster.cpp
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/Codeforces-contest/D_Palindromex.cpp
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/Codeforces-contest-235
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/Codeforces-contest-235/.cph
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/Codeforces-contest-235/Balanced_Positions_in_a_Permutation.cpp
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/Codeforces-contest-235/Contest_Registration_Fee.cpp
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/Codeforces-contest-235/Recover_Palindrome.cpp
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/C_Berpizza.cpp
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/C_Dora_and_Search.cpp
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/C_Numbers_on_Whiteboard.cpp
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/C_Numeric_String_Template copy.cpp
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/C_Numeric_String_Template.cpp
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/C_Train_and_Queries.cpp
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/D_Epic_Transformation.cpp
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/D_Matryoshkas phitron.cpp
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/D_Matryoshkas.cpp
+./Problem Solving Club/XPSC 08 Week-3 (STL-2)/E_2_Letter_Strings.cpp
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/.cph
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/.cph/.A_Alexey_and_Train.cpp_5fedd79617f7c5cab913e4312fc632b1.prob
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/.cph/.A_Average_Height.cpp_8acb95375dab21a930c8f2bbd37deef9.prob
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/.cph/.A_Balance_the_Bits.cpp_897dfeea77b824d2426f0ac3c61c154a.prob
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/.cph/.A_Phoenix_and_Gold.cpp_3474b5751d60539c8a79c920eaece9b6.prob
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/.cph/.A_Special_Characters.cpp_b0d776f0f0852ff0967684701785428b.prob
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/.cph/.A_Spy_Detected.cpp_104d8aebedf0f526cdd372af27c4e036.prob
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/.cph/.A_Strange_Table.cpp_93dbe0b65374cc2dbf3e9c8455081c27.prob
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/.cph/.B_Long_Long.cpp_1f3e067bfa518d61f1b55b3ce260354b.prob
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/.cph/.B_Number_of_Smaller.cpp_1e59b61b24be5e138f881a7a8d0f37da.prob
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/.cph/.C_Grandma_Capa_Knits_a_Scarf.cpp_a9e8b07019b64ef9ac5836768c94e04c.prob
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/.cph/.C_Number_of_Equal Optimized.cpp_8a4b57cd50a8df5cc83c44121404121e.prob
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/.cph/.C_Number_of_Equal.cpp_3aec4b80145575739ddecba6ef9efa4a.prob
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/.cph/.C_Prefix_Min_and_Suffix_Max.cpp_b2c64afdc494db89a452746fe41d1c0a.prob
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/.cph/.C_Prepend_and_Append.cpp_b35e22f99a8af0df777e38552ea5dd80.prob
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/.cph/.C_Three_Parts_of_the_Array.cpp_9093f02c8fc458f65d023ff7d34f2ec5.prob
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/.cph/.Decoration Discount.cpp_0f6d155fedcb00fa734ca4d39aaa19aa.prob
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/.cph/.D_1_D_Eraser.cpp_9f1a5d68f4cbf40ab82c53bd645086a8.prob
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/.cph/.D_Black_and_White_Stripe.cpp_41ebbb48cab00d54ac2abc18a511931b.prob
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/.cph/.D_Right_Left_Wrong.cpp_6cf3c0580d77e361569a8572b681752a.prob
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/.cph/.Expensive Buying.cpp_96ede880d6f97f99646439d721c71c39.prob
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/.cph/.H - Sum of Two Values.cpp_c7f1f868066b0c8339707690e77a530a.prob
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/.cph/.Min-Max Deletion.cpp_35e21e6509032621020ac1878b116a5b.prob
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/.cph/.Prime Sum.cpp_4094ab6f4dd923fb5438861fb28489f0.prob
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/.cph/.Remaining Money.cpp_965b80e250242fc791da6b1adc7d2976.prob
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/.cph/.Subarray_Sums_I.cpp_72a52613020e80387753260f4397a9fc.prob
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/.cph/.Subarray_Sums_II.cpp_b4cfea45444e5ea69d77f50c191698ea.prob
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/.cph/.Sum_of_Three_Values.cpp_6c45e898bd80378e69fccafc540074cd.prob
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/A_Alexey_and_Train.cpp
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/A_Average_Height.cpp
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/A_Balance_the_Bits.cpp
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/A_Phoenix_and_Gold.cpp
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/A_Special_Characters.cpp
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/A_Spy_Detected.cpp
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/A_Strange_Table.cpp
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/B_Long_Long.cpp
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/B_Number_of_Smaller.cpp
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/C_Grandma_Capa_Knits_a_Scarf.cpp
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/C_Number_of_Equal Optimized.cpp
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/C_Number_of_Equal.cpp
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/C_Prefix_Min_and_Suffix_Max.cpp
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/C_Prepend_and_Append.cpp
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/C_Three_Parts_of_the_Array.cpp
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/Decoration Discount.cpp
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/D_1_D_Eraser.cpp
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/D_Black_and_White_Stripe.cpp
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/D_Right_Left_Wrong.cpp
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/Expensive Buying.cpp
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/H - Sum of Two Values.cpp
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/Min-Max Deletion.cpp
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/Prime Sum.cpp
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/Remaining Money.cpp
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/Subarray_Sums_I.cpp
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/Subarray_Sums_II.cpp
+./Problem Solving Club/XPSC 08 Week-5 (Two pointer sliding window)/Sum_of_Three_Values.cpp
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/.cph
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/.cph/.A_Deranged_Deletions.cpp_cf1ed34dd820abfaa7c0de283ddba205.prob
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/.cph/.A_Eating_Game.cpp_978385eac87d5db7970460cfe09f641e.prob
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/.cph/.A_Segment_with_Small_Sum.cpp_456e90ca0a833163ed701b01780b0ead.prob
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/.cph/.A_Sieve_of_Erato_67_henes.cpp_cf9877a0d4788681fda2437a060d73ac.prob
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/.cph/.B_Deletion_Sort.cpp_922ce0bacef8ac3a709de4b001842a83.prob
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/.cph/.B_Heapify_1.cpp_326bf08bfb4c136ac240ad9effadcd80.prob
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/.cph/.B_Not_Quite_a_Palindromic_String.cpp_1e2b4dfa50100195bd5345f6bd2e2c92.prob
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/.cph/.C_Boats_Competition.cpp_c7306fab945f558474d492124cc90f81.prob
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/.cph/.C_Dice_Roll_Sequence.cpp_91e4ca5a48c5005296e34099333db518.prob
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/.cph/.C_Number_of_Segments_with_Small_Sum.cpp_e6d04502864850abbeb3066f5e28a0f0.prob
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/.cph/.C_Specialty_String.cpp_04cf406d5eb72bda7ff658f0b79491ea.prob
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/.cph/.D_Absolute_Cinema.cpp_09bd1fa58131eb4df9323eb5534c8754.prob
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/.cph/.D_Portal.cpp_a7c532b0fd6a23e43996fc3b5561c3e3.prob
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/.cph/.D_Right_Left_Wrong.cpp_eb7a19fd28fd219e3ad2e492fba3ad2f.prob
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/.cph/.E_Binary_Deque.cpp_73829701202d04f9dfcd0628b30366aa.prob
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/.cph/.F_Money_Trees.cpp_7c8c08c6508dd6b77d34447296ac18a4.prob
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/.cph/.F_Segments_with_Small_Spread.cpp_90689ccd261dbf9cd5c1558e49b803da.prob
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/.cph/.Longest Subarray with Sum K.cpp_b25f71f44c22dd4a105843ecd56bdb10.prob
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/A_Deranged_Deletions.cpp
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/A_Eating_Game.cpp
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/A_Segment_with_Small_Sum.cpp
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/A_Sieve_of_Erato_67_henes.cpp
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/B_Deletion_Sort.cpp
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/B_Heapify_1.cpp
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/B_Not_Quite_a_Palindromic_String.cpp
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/C_Boats_Competition.cpp
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/C_Dice_Roll_Sequence.cpp
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/C_Number_of_Segments_with_Small_Sum.cpp
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/C_Specialty_String.cpp
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/D_Absolute_Cinema.cpp
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/D_Portal.cpp
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/D_Right_Left_Wrong.cpp
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/E_Binary_Deque.cpp
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/F_Money_Trees.cpp
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/F_Segments_with_Small_Spread.cpp
+./Problem Solving Club/XPSC 08 Week-6 (Twopointer sliding window-2)/Longest Subarray with Sum K.cpp
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)/.cph
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)/.cph/.ALIEN_OR.cpp_0fc6fc119346a1f04a4e6ada33e3ceba.prob
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)/.cph/.A_Min_Or_Sum.cpp_b921de03b1939ceae9a92a059aec4ade.prob
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)/.cph/.A_Mocha_and_Math.cpp_c26b871dd35b3b2b1bef7c91a1806247.prob
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)/.cph/.bit_manipulation.cpp_4c9d1a3dbf8285a7329e1b522b743b21.prob
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)/.cph/.B_AND_Reconstruction.cpp_a11a603d537f591f27d8664bfd73197d.prob
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)/.cph/.B_Fun_Game.cpp_ca7a3aff1e82f61ff3dbc3284713d345.prob
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)/.cph/.B_Mainak_and_Interesting_Sequence.cpp_5b5b5d5cd8d9c34d8fbb1a29ec49a64a.prob
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)/.cph/.Dull_Operation.cpp_f37f93e02d7052c026b37616df461edf.prob
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)/.cph/.H_Maximal_AND.cpp_8d8ffa984c56b280fed8cbbe46dda604.prob
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)/.cph/.in_build_bitwise_function.cpp_4fe0198009283acd2130fdaaea95b3a6.prob
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)/.cph/.Minimum_XOR.cpp_7c57b71b803d9f3c8546e1dbfb552a25.prob
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)/.cph/.NASA.cpp_77509bd6d65b8ba741e0c13105d6902a.prob
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)/.cph/.Xorry_1.cpp_6969eec0649653cd22c9e40a91244a75.prob
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)/.cph/.XOR_Smaller.cpp_c7ee744f2318ff7854e2fd2ac28ed91d.prob
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)/ALIEN_OR.cpp
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)/A_Min_Or_Sum.cpp
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)/A_Mocha_and_Math.cpp
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)/bit_manipulation.cpp
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)/B_AND_Reconstruction.cpp
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)/B_Fun_Game.cpp
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)/B_Mainak_and_Interesting_Sequence.cpp
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)/Dull_Operation.cpp
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)/H_Maximal_AND.cpp
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)/in_build_bitwise_function.cpp
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)/Minimum_XOR.cpp
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)/NASA.cpp
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)/Xorry_1.cpp
+./Problem Solving Club/XPSC 08 Week-7 (Bit manipulation)/XOR_Smaller.cpp
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/.cph
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/.cph/.A_k_th_divisor.cpp_f768f89e790e9c8a21c8e08e4e378f16.prob
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/.cph/.A_LCM_Problem.cpp_f7b07dbbe2f6b2f222f5da3a5e324fe1.prob
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/.cph/.A_Nastia_and_Nearly_Good_Numbers.cpp_0a17c4e92c4113d96bbed59c42205721.prob
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/.cph/.B_MIN_GCD.cpp_3bc290cd0103a7099e58556561d0708e.prob
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/.cph/.B_Relatively_Prime_Pairs.cpp_69a7cf6e965544200c7a417058375302.prob
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/.cph/.C_Joty_and_Chocolate.cpp_e94fb1caef91d398624d9c329d515fea.prob
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/.cph/.C_Non_coprime_Split.cpp_2384a5758afaa0a92ca258fa48dadf89.prob
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/.cph/.C_Paint_the_Array.cpp_50ec3a483f2c40966c8a0f0c3d8757f8.prob
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/.cph/.D_Coprime.cpp_1fa0ef6ff864a320b4a6d5c39d1b9765.prob
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/.cph/.D_Swords.cpp_450c903801c0e37fb6811911639d0927.prob
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/.cph/.D_Taxes.cpp_76e5d9e71f59c10387993432239bf129.prob
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/.cph/.Exponentiation.cpp_679d145c7da73ec698eb5ac823a1459f.prob
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/.cph/.gcd_lcm.cpp_1a27ffebc28334502070c988102051ec.prob
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/.cph/.Large_Factorial.cpp_845861bdaeffb5b1e37fbf4cc0d9ef1f.prob
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/.cph/.Primality Test.cpp_315b6a8ec05c3814fc80810392a811cf.prob
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/A_k_th_divisor.cpp
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/A_LCM_Problem.cpp
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/A_Nastia_and_Nearly_Good_Numbers.cpp
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/B_MIN_GCD.cpp
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/B_Relatively_Prime_Pairs.cpp
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/C_Joty_and_Chocolate.cpp
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/C_Non_coprime_Split.cpp
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/C_Paint_the_Array.cpp
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/D_Coprime.cpp
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/D_Swords.cpp
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/D_Taxes.cpp
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/Exponentiation.cpp
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/gcd_lcm.cpp
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/Large_Factorial.cpp
+./Problem Solving Club/XPSC 08 Week-8 (Math and Number Theory)/Primality Test.cpp
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/.cph
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/.cph/.Apple_Division copy.cpp_43c76b49354f417222783bc97eb4db4b.prob
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/.cph/.Apple_Division.cpp_c7640d6b4a4fd6abd6d62adfd2f0f7b7.prob
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/.cph/.A_Binary_Search.cpp_8380e11f9a3199c034de6909e0e4f86b.prob
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/.cph/.A_Finite_or_not.cpp_92cc90b4c12876f812bb9df9b7f24e7f.prob
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/.cph/.A_Guess_the_Maximum.cpp_3cdad376950f6a1e44426ef25315d76a.prob
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/.cph/.A_Problem_Generator.cpp_78a4cc699dbe49bd1abe7287f08d55da.prob
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/.cph/.B_Closest_to_the_Left.cpp_1ea664d12087401a96b79ab58a596f0f.prob
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/.cph/.B_Friendly_Arrays.cpp_5f87f19909c0ca611c28c5741a97e343.prob
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/.cph/.B_Interesting_drink.cpp_5a41874b87d6ce2adad3f87187c0d1b8.prob
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/.cph/.B_Worms.cpp_e541fa9c0034a21c26ddd2b5aec663dd.prob
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/.cph/.C_Closest_to_the_Right.cpp_70ee5710efba77e68cac9c690b4abbd2.prob
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/.cph/.C_MEX_Repetition.cpp_c960cd40151892303404bfe138ac1c6a.prob
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/.cph/.C_Number_of_Pairs.cpp_7d536fca8bd6084d09f4af32e4046efe.prob
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/.cph/.C_Rudolf_and_the_Ugly_String.cpp_c74e9133091816c88ab502ce802cc702.prob
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/.cph/.C_Tiles_Comeback.cpp_508089d8ee0a23b34d4ceacf7d3ed951.prob
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/.cph/.Distinct_Values_Subarrays_II.cpp_69cc90d2dd3bed69572ea69d18683e2b.prob
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/.cph/.D_Fast_search.cpp_29a1f9e9efc8ccc276ada1186eec447e.prob
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/.cph/.E_Eating_Queries.cpp_14184d897e7e8082372a4bb3879fa94f.prob
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/.cph/.E_Scuza.cpp_21141b4259bb9d65c3b8fc83898349e1.prob
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/.cph/.K - The Playboy Chimp.cpp_b5e053fc9d25282bab538851d99e601a.prob
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/.cph/.L - Palindrome Reorder.cpp_e008e062568c7ccd7f54dbd29cc63761.prob
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/.cph/.O_Apple_Division.cpp_79a36cb4726b94c43154534ee7a1931f.prob
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/.cph/.Subarray Divisibility.cpp_df93fb26a6c5eab12a9ae0b977431b0c.prob
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/.cph/.Subarray_Divisibility.cpp_dd12433419055b4278d929536cdbaca7.prob
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/.cph/.subsegment.cpp_1e5c49267f64086f8758398ed71a30f9.prob
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/.cph/.Where is the  marble.cpp_b3d2e0ae027bfbbcd55b6f8396203cf5.prob
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/Apple_Division copy.cpp
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/Apple_Division.cpp
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/A_Binary_Search.cpp
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/A_Finite_or_not.cpp
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/A_Guess_the_Maximum.cpp
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/A_Problem_Generator.cpp
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/B_Closest_to_the_Left.cpp
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/B_Friendly_Arrays.cpp
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/B_Interesting_drink.cpp
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/B_Worms.cpp
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/C_Closest_to_the_Right.cpp
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/C_MEX_Repetition.cpp
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/C_Number_of_Pairs.cpp
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/C_Rudolf_and_the_Ugly_String.cpp
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/C_Tiles_Comeback.cpp
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/Distinct_Values_Subarrays_II.cpp
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/D_Fast_search.cpp
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/E_Eating_Queries.cpp
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/E_Scuza.cpp
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/K - The Playboy Chimp.cpp
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/L - Palindrome Reorder.cpp
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/O_Apple_Division.cpp
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/Subarray Divisibility.cpp
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/Subarray_Divisibility.cpp
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/subsegment.cpp
+./Problem Solving Club/XPSC 08 Week-9 (Binary Search)/Where is the  marble.cpp
+./SDT
+./SDT/01.OOP and Python Programming
+./SDT/01.OOP and Python Programming/Assignement-1
+./SDT/01.OOP and Python Programming/Assignement-1/.cph
+./SDT/01.OOP and Python Programming/Assignement-1/Good_Sequence.py
+./SDT/01.OOP and Python Programming/Assignement-1/pyramid.py
+./SDT/01.OOP and Python Programming/Assignement-1/P_Minimize_Number.py
+./SDT/01.OOP and Python Programming/Assignement-1/S_Max_Split.py
+./SDT/01.OOP and Python Programming/Basic
+./SDT/01.OOP and Python Programming/Basic/.cph
+./SDT/01.OOP and Python Programming/Basic/1_sylabus.py
+./SDT/01.OOP and Python Programming/Basic/default_argument.py
+./SDT/01.OOP and Python Programming/Basic/I_Palindrome.py
+./SDT/01.OOP and Python Programming/Basic/key_argument_function.py
+./SDT/01.OOP and Python Programming/Basic/list.py
+./SDT/01.OOP and Python Programming/Basic/list_comprehension.py
+./SDT/01.OOP and Python Programming/Basic/modules.py
+./SDT/01.OOP and Python Programming/Basic/M_Lucky_Numbers.py
+./SDT/01.OOP and Python Programming/Basic/scope.py
+./SDT/01.OOP and Python Programming/Basic/tempCodeRunnerFile.py
+./SDT/01.OOP and Python Programming/Basic/__pycache__
+./SDT/01.OOP and Python Programming/Basic 2
+./SDT/01.OOP and Python Programming/Basic 2/.cph
+./SDT/01.OOP and Python Programming/Basic 2/dictionary.py
+./SDT/01.OOP and Python Programming/Basic 2/external_package pyautogui and opencv.py
+./SDT/01.OOP and Python Programming/Basic 2/module.py
+./SDT/01.OOP and Python Programming/Basic 2/set.py
+./SDT/01.OOP and Python Programming/Basic 2/string.py
+./SDT/01.OOP and Python Programming/Basic 2/tempCodeRunnerFile.py
+./SDT/01.OOP and Python Programming/Basic 2/tuple.py
+./SDT/01.OOP and Python Programming/for_loop.py
+./SDT/01.OOP and Python Programming/MidTerm
+./SDT/01.OOP and Python Programming/MidTerm/Student_database.py
+./SDT/01.OOP and Python Programming/OOP_More
+./SDT/01.OOP and Python Programming/OOP_More/Composition.py
+./SDT/01.OOP and Python Programming/OOP_More/Decorator.py
+./SDT/01.OOP and Python Programming/OOP_More/Inheritance.py
+./SDT/01.OOP and Python Programming/OOP_More/inner_function.py
+./SDT/01.OOP and Python Programming/OOP_More/Method_overriding.py
+./SDT/01.OOP and Python Programming/OOP_More/Overriding.py
+./SDT/01.OOP and Python Programming/OOP_project
+./SDT/01.OOP and Python Programming/OOP_project/Bank_Account.py
+./SDT/01.OOP and Python Programming/OOP_project/Calculator.py
+./SDT/01.OOP and Python Programming/OOP_project/Examination_system.py
+./XPSC Super Zone
+./XPSC Super Zone/Bonus Module
+./XPSC Super Zone/Bonus Module/.cph
+./XPSC Super Zone/Bonus Module/.cph/.B_Queries_about_less_or_equal_elements.cpp_0d389fee8d4d2b4061bd132548dd7433.prob
+./XPSC Super Zone/Bonus Module/.cph/.C_Little_Girl_and_Maximum_Sum.cpp_62f8f7e82f9637be96a7665b06ed62d6.prob
+./XPSC Super Zone/Bonus Module/.cph/.C_Two_TVs.cpp_2ce52a4b0fc4e852beeb0653f10b8f0c.prob
+./XPSC Super Zone/Bonus Module/.cph/.difference Array.cpp_039e2cb07789da9775ee6cf22327e3f0.prob
+./XPSC Super Zone/Bonus Module/.cph/.Inversion_Count.cpp_215de3e4cea3e2bc73e80f96047fbecf.prob
+./XPSC Super Zone/Bonus Module/.cph/.PBDS.cpp_6f6219a01271b144fea21023fabad036.prob
+./XPSC Super Zone/Bonus Module/.cph/.Sliding_Window_Median.cpp_80bd9e7f3e331576a735422129001950.prob
+./XPSC Super Zone/Bonus Module/B_Queries_about_less_or_equal_elements.cpp
+./XPSC Super Zone/Bonus Module/C_Little_Girl_and_Maximum_Sum.cpp
+./XPSC Super Zone/Bonus Module/C_Two_TVs.cpp
+./XPSC Super Zone/Bonus Module/difference Array.cpp
+./XPSC Super Zone/Bonus Module/Inversion_Count.cpp
+./XPSC Super Zone/Bonus Module/PBDS.cpp
+./XPSC Super Zone/Bonus Module/Sliding_Window_Median.cpp
+./XPSC Super Zone/DSU
+./XPSC Super Zone/DSU/.cph
+./XPSC Super Zone/DSU/.cph/.A_Disjoint_Sets_Union.cpp_0d5dd9e18fe699e1f7385f30ae7e1d34.prob
+./XPSC Super Zone/DSU/.cph/.B_Disjoint_Sets_Union_2.cpp_6fb8fc86f9717a7f3be94135dcab5035.prob
+./XPSC Super Zone/DSU/.cph/.C_News_Distribution.cpp_2b410d9a6b599e5f9b67d3ede34804dc.prob
+./XPSC Super Zone/DSU/.cph/.D_Cutting_a_graph.cpp_10692e931fbf961003fa8d3608217977.prob
+./XPSC Super Zone/DSU/.cph/.D_Social_Network.cpp_67943fbb2d2535613105f408fce2fddb.prob
+./XPSC Super Zone/DSU/A_Disjoint_Sets_Union.cpp
+./XPSC Super Zone/DSU/B_Disjoint_Sets_Union_2.cpp
+./XPSC Super Zone/DSU/C_News_Distribution.cpp
+./XPSC Super Zone/DSU/D_Cutting_a_graph.cpp
+./XPSC Super Zone/DSU/D_Social_Network.cpp
+./XPSC Super Zone/Week -1 Binary Search-2
+./XPSC Super Zone/Week -1 Binary Search-2/.cph
+./XPSC Super Zone/Week -1 Binary Search-2/.cph/.B_The_Third_Side.cpp_366d0a327a40d66cf37c31b6b9b7faf3.prob
+./XPSC Super Zone/Week -1 Binary Search-2/.cph/.C_K_th_Not_Divisible_by_n.cpp_b6f07b0aa88a56b179400af5a8d242ae.prob
+./XPSC Super Zone/Week -1 Binary Search-2/.cph/.C_Maximum_Median.cpp_a0c79a7503a8a89dccd22ae781e49f29.prob
+./XPSC Super Zone/Week -1 Binary Search-2/.cph/.C_MEXOR.cpp_65613eb407c94ce0a6738cb688e8c0f8.prob
+./XPSC Super Zone/Week -1 Binary Search-2/.cph/.D_Children_Holiday.cpp_2195acc51e0a7d58768c5c66c2e2feaf.prob
+./XPSC Super Zone/Week -1 Binary Search-2/.cph/.D_Wooden_Toy_Festival.cpp_fb1272c24363bb7ab906f8dd70a01831.prob
+./XPSC Super Zone/Week -1 Binary Search-2/.cph/.E_Klee_s_SUPER_DUPER_LARGE_Array.cpp_74e411d85a291ba0c23530212a208be9.prob
+./XPSC Super Zone/Week -1 Binary Search-2/.cph/.Factory_Machines.cpp_bdeab81117a34ff98c9cf870374a9a62.prob
+./XPSC Super Zone/Week -1 Binary Search-2/.cph/.F_Final_Boss.cpp_c95bfa62bee037c4e81f30255a619ddb.prob
+./XPSC Super Zone/Week -1 Binary Search-2/.cph/.F_String_Game.cpp_ffc02b343d109c423c4431e28acd75e6.prob
+./XPSC Super Zone/Week -1 Binary Search-2/B_The_Third_Side.cpp
+./XPSC Super Zone/Week -1 Binary Search-2/C_K_th_Not_Divisible_by_n.cpp
+./XPSC Super Zone/Week -1 Binary Search-2/C_Maximum_Median.cpp
+./XPSC Super Zone/Week -1 Binary Search-2/C_MEXOR.cpp
+./XPSC Super Zone/Week -1 Binary Search-2/D_Children_Holiday.cpp
+./XPSC Super Zone/Week -1 Binary Search-2/D_Wooden_Toy_Festival.cpp
+./XPSC Super Zone/Week -1 Binary Search-2/E_Klee_s_SUPER_DUPER_LARGE_Array.cpp
+./XPSC Super Zone/Week -1 Binary Search-2/Factory_Machines.cpp
+./XPSC Super Zone/Week -1 Binary Search-2/F_Final_Boss.cpp
+./XPSC Super Zone/Week -1 Binary Search-2/F_String_Game.cpp
+./XPSC Super Zone/Week-2 Match & Number Theory-2
+./XPSC Super Zone/Week-2 Match & Number Theory-2/.cph
+./XPSC Super Zone/Week-2 Match & Number Theory-2/.cph/.A_Almost_Prime.cpp_ed2aa59838609f085349ad24741ef4bf.prob
+./XPSC Super Zone/Week-2 Match & Number Theory-2/.cph/.A_Bachgold_Problem.cpp_5f7abdc97f63b6b9a0de57e809d4d78d.prob
+./XPSC Super Zone/Week-2 Match & Number Theory-2/.cph/.B_Bash_s_Big_Day.cpp_7fdabacde5f127cee74264a87c87514c.prob
+./XPSC Super Zone/Week-2 Match & Number Theory-2/.cph/.B_Composite_Coloring.cpp_b91089ed1f4fe525b8deef643616dbdc.prob
+./XPSC Super Zone/Week-2 Match & Number Theory-2/.cph/.B_Different_Divisors.cpp_ec7c2bf728ead6571ab14edd8e3fb5be.prob
+./XPSC Super Zone/Week-2 Match & Number Theory-2/.cph/.B_Sherlock_and_his_girlfriend.cpp_91f18b0fb469cb94cf0bcff2a568ae2b.prob
+./XPSC Super Zone/Week-2 Match & Number Theory-2/.cph/.B_T_primes.cpp_6eac71a916fe478e712db1ae65abf6f5.prob
+./XPSC Super Zone/Week-2 Match & Number Theory-2/.cph/.Counting_Divisors.cpp_e80eee47351d719fe08c69392ad86f85.prob
+./XPSC Super Zone/Week-2 Match & Number Theory-2/.cph/.D_Divide_and_Equalize.cpp_def0527606109c700f9cac4e6a923ee6.prob
+./XPSC Super Zone/Week-2 Match & Number Theory-2/.cph/.E_Interesting_Ratio.cpp_e0007c24ae7fabefb3ae316a455b04ab.prob
+./XPSC Super Zone/Week-2 Match & Number Theory-2/.cph/.F_We_Were_Both_Children.cpp_2c67dc1537be7a4822a4967edc8740b3.prob
+./XPSC Super Zone/Week-2 Match & Number Theory-2/.cph/.Prime_factorization_single_value.cpp_eeb2d00bc6221e4a9ae043dbcf8bcf55.prob
+./XPSC Super Zone/Week-2 Match & Number Theory-2/.cph/.Prime_factorization_SPF_single_value.cpp_992474ba6490d9570b5cae5ea4b35487.prob
+./XPSC Super Zone/Week-2 Match & Number Theory-2/.cph/.prime_factorization_using_seive.cpp_07ca4dbd361bba58bdda276d3d6fa2a5.prob
+./XPSC Super Zone/Week-2 Match & Number Theory-2/.cph/.Seive_algorithm.cpp_96e45d856ee436c1113c5c4999e6c4ef.prob
+./XPSC Super Zone/Week-2 Match & Number Theory-2/.cph/.test.cpp_326e1d4818dd68a06b4374e2d53c3a2a.prob
+./XPSC Super Zone/Week-2 Match & Number Theory-2/A_Almost_Prime.cpp
+./XPSC Super Zone/Week-2 Match & Number Theory-2/A_Bachgold_Problem.cpp
+./XPSC Super Zone/Week-2 Match & Number Theory-2/B_Bash_s_Big_Day.cpp
+./XPSC Super Zone/Week-2 Match & Number Theory-2/B_Composite_Coloring.cpp
+./XPSC Super Zone/Week-2 Match & Number Theory-2/B_Different_Divisors.cpp
+./XPSC Super Zone/Week-2 Match & Number Theory-2/B_Sherlock_and_his_girlfriend.cpp
+./XPSC Super Zone/Week-2 Match & Number Theory-2/B_T_primes.cpp
+./XPSC Super Zone/Week-2 Match & Number Theory-2/Counting_Divisors.cpp
+./XPSC Super Zone/Week-2 Match & Number Theory-2/D_Divide_and_Equalize.cpp
+./XPSC Super Zone/Week-2 Match & Number Theory-2/E_Interesting_Ratio.cpp
+./XPSC Super Zone/Week-2 Match & Number Theory-2/F_We_Were_Both_Children.cpp
+./XPSC Super Zone/Week-2 Match & Number Theory-2/Prime_factorization_SPF_single_value.cpp
+./XPSC Super Zone/Week-2 Match & Number Theory-2/prime_factorization_using_seive.cpp
+./XPSC Super Zone/Week-2 Match & Number Theory-2/Seive_algorithm.cpp
+./XPSC Super Zone/Week-2 Match & Number Theory-2/test.cpp
+./XPSC Super Zone/Week-3 Bitmanipulation-2
+./XPSC Super Zone/Week-3 Bitmanipulation-2/.cph
+./XPSC Super Zone/Week-3 Bitmanipulation-2/.cph/.A_Absolute_Maximization.cpp_8deacd8d9c70a1ccd0c09b17614cb840.prob
+./XPSC Super Zone/Week-3 Bitmanipulation-2/.cph/.A_XORwice.cpp_ce090f1b053f51606ad28f933cad9bec.prob
+./XPSC Super Zone/Week-3 Bitmanipulation-2/.cph/.B_Fedor_and_New_Game.cpp_b9a255a0312e0e06f22e49f29e9869db.prob
+./XPSC Super Zone/Week-3 Bitmanipulation-2/.cph/.B_Petr_and_a_Combination_Lock.cpp_21729fbaf532fd39077c0047a18339e2.prob
+./XPSC Super Zone/Week-3 Bitmanipulation-2/.cph/.B_Rock_and_Lever.cpp_84a851ea8dfd6757fc10bbc60d595471.prob
+./XPSC Super Zone/Week-3 Bitmanipulation-2/.cph/.B_Tavas_and_SaDDas.cpp_124f35010041ff2643b74545ca99d3b5.prob
+./XPSC Super Zone/Week-3 Bitmanipulation-2/.cph/.B_Turtle_and_an_Infinite_Sequence.cpp_d75a5b189010f66f5949ded9f0e34324.prob
+./XPSC Super Zone/Week-3 Bitmanipulation-2/.cph/.B_XOR_Palindromes.cpp_55a647c6f9e184d165583dad2dbca5b0.prob
+./XPSC Super Zone/Week-3 Bitmanipulation-2/.cph/.C_Bitwise_Balancing.cpp_f58059bb7e8ac9d4dffda9e314e654a9.prob
+./XPSC Super Zone/Week-3 Bitmanipulation-2/.cph/.C_Increasing_Sequence_with_Fixed_OR.cpp_55ef3527657a05153804f25a87370c2b.prob
+./XPSC Super Zone/Week-3 Bitmanipulation-2/.cph/.masking.cpp_9b20364424a4fee7fa5b6b9238220a58.prob
+./XPSC Super Zone/Week-3 Bitmanipulation-2/.cph/.Xorry_2.cpp_03f2a8ae86c99171a9d0e6d008c2e35c.prob
+./XPSC Super Zone/Week-3 Bitmanipulation-2/A_Absolute_Maximization.cpp
+./XPSC Super Zone/Week-3 Bitmanipulation-2/A_XORwice.cpp
+./XPSC Super Zone/Week-3 Bitmanipulation-2/B_Fedor_and_New_Game.cpp
+./XPSC Super Zone/Week-3 Bitmanipulation-2/B_Petr_and_a_Combination_Lock.cpp
+./XPSC Super Zone/Week-3 Bitmanipulation-2/B_Rock_and_Lever.cpp
+./XPSC Super Zone/Week-3 Bitmanipulation-2/B_Tavas_and_SaDDas.cpp
+./XPSC Super Zone/Week-3 Bitmanipulation-2/B_Turtle_and_an_Infinite_Sequence.cpp
+./XPSC Super Zone/Week-3 Bitmanipulation-2/B_XOR_Palindromes.cpp
+./XPSC Super Zone/Week-3 Bitmanipulation-2/C_Bitwise_Balancing.cpp
+./XPSC Super Zone/Week-3 Bitmanipulation-2/C_Increasing_Sequence_with_Fixed_OR.cpp
+./XPSC Super Zone/Week-3 Bitmanipulation-2/masking.cpp
+./XPSC Super Zone/Week-3 Bitmanipulation-2/Xorry_2.cpp
+./XPSC Super Zone/Week-4 Recursion
+./XPSC Super Zone/Week-4 Recursion/.cph
+./XPSC Super Zone/Week-4 Recursion/.cph/.A_Find_Extra_One.cpp_9efa7fef0e33d580599abc1e9f659526.prob
+./XPSC Super Zone/Week-4 Recursion/.cph/.A_Line_Trip.cpp_c1069e8cd7db2ee8d741811dc3046be2.prob
+./XPSC Super Zone/Week-4 Recursion/.cph/.A_Rook.cpp_43a89afeff4b051f401ecc5f375f3b2f.prob
+./XPSC Super Zone/Week-4 Recursion/.cph/.B_Position_in_Fraction.cpp_f67c3c14952ef79f785fdacc093a6b4f.prob
+./XPSC Super Zone/Week-4 Recursion/.cph/.C_Remove_Extra_One.cpp_c84b37e702cf192570fd6068b8ba3dfb.prob
+./XPSC Super Zone/Week-4 Recursion/.cph/.Permuation_3.cpp_01717b82d3ddc0ce776497548dc63086.prob
+./XPSC Super Zone/Week-4 Recursion/.cph/.Permutations.cpp_0e82f77c32dc7e98e4590a5696c8e618.prob
+./XPSC Super Zone/Week-4 Recursion/.cph/.Permutation_2.cpp_f661a4226d317469536d164e2fa1e2b4.prob
+./XPSC Super Zone/Week-4 Recursion/A_Find_Extra_One.cpp
+./XPSC Super Zone/Week-4 Recursion/A_Line_Trip.cpp
+./XPSC Super Zone/Week-4 Recursion/A_Rook.cpp
+./XPSC Super Zone/Week-4 Recursion/B_Position_in_Fraction.cpp
+./XPSC Super Zone/Week-4 Recursion/C_Remove_Extra_One.cpp
+./XPSC Super Zone/Week-4 Recursion/Permuation_3.cpp
+./XPSC Super Zone/Week-4 Recursion/Permutations.cpp
+./XPSC Super Zone/Week-4 Recursion/Permutation_2.cpp
+./XPSC Super Zone/Week-5 Tree & Graph
+./XPSC Super Zone/Week-5 Tree & Graph/.cph
+./XPSC Super Zone/Week-5 Tree & Graph/.cph/.A_King_Escape.cpp_e8586dd97a9b4499cc0b64b80279515a.prob
+./XPSC Super Zone/Week-5 Tree & Graph/.cph/.A_Mahmoud_and_Ehab_and_the_MEX.cpp_e5ea7bb51f1c34d415c8976cdf1ce00e.prob
+./XPSC Super Zone/Week-5 Tree & Graph/.cph/.B_Mahmoud_and_Ehab_and_the_bipartiteness.cpp_bbcc535c19063a087b9938c24d9c42fb.prob
+./XPSC Super Zone/Week-5 Tree & Graph/.cph/.C_Anji_s_Binary_Tree.cpp_12771ff6df7971f3c8ae9fdd1b1d8396.prob
+./XPSC Super Zone/Week-5 Tree & Graph/.cph/.C_Cut_em_all.cpp_92e768f437d5a2b4234852d12befbf22.prob
+./XPSC Super Zone/Week-5 Tree & Graph/.cph/.C_Queen.cpp_8d0705a19bc415a3c6240ccf85ad2e7c.prob
+./XPSC Super Zone/Week-5 Tree & Graph/.cph/.dfs.cpp_3a209f3d7ff8fa92084e328201ce25e5.prob
+./XPSC Super Zone/Week-5 Tree & Graph/.cph/.dfs_subtree.cpp_b71e722da70ef373f9e263323cb8ef2b.prob
+./XPSC Super Zone/Week-5 Tree & Graph/.cph/.D_Apple_Tree.cpp_f4e6159cc91a2f11e69231cef4bdb9aa.prob
+./XPSC Super Zone/Week-5 Tree & Graph/.cph/.D_Districts_Connection.cpp_b59feda5d780ac9c6ab06cf2387992f5.prob
+./XPSC Super Zone/Week-5 Tree & Graph/.cph/.D_Masha_and_a_Beautiful_Tree.cpp_96313cf8ce5b86ab81647fa0dbf390b1.prob
+./XPSC Super Zone/Week-5 Tree & Graph/.cph/.E_The_Lakes.cpp_5439316baa382c4534c87a4c1ffe210c.prob
+./XPSC Super Zone/Week-5 Tree & Graph/.cph/.F_Forever_Winter.cpp_065fd9cbc16458e4cf87aff8f8054b03.prob
+./XPSC Super Zone/Week-5 Tree & Graph/.cph/.G_White_Black_Balanced_Subtrees.cpp_4138a4468846580d58674b4d88b2cb59.prob
+./XPSC Super Zone/Week-5 Tree & Graph/.cph/.Test.cpp_0cee45535910ec8878be2ba5ad1ff641.prob
+./XPSC Super Zone/Week-5 Tree & Graph/A_King_Escape.cpp
+./XPSC Super Zone/Week-5 Tree & Graph/A_Mahmoud_and_Ehab_and_the_MEX.cpp
+./XPSC Super Zone/Week-5 Tree & Graph/B_Mahmoud_and_Ehab_and_the_bipartiteness.cpp
+./XPSC Super Zone/Week-5 Tree & Graph/C_Anji_s_Binary_Tree.cpp
+./XPSC Super Zone/Week-5 Tree & Graph/C_Cut_em_all.cpp
+./XPSC Super Zone/Week-5 Tree & Graph/C_Queen.cpp
+./XPSC Super Zone/Week-5 Tree & Graph/dfs.cpp
+./XPSC Super Zone/Week-5 Tree & Graph/dfs_subtree.cpp
+./XPSC Super Zone/Week-5 Tree & Graph/D_Apple_Tree.cpp
+./XPSC Super Zone/Week-5 Tree & Graph/D_Districts_Connection.cpp
+./XPSC Super Zone/Week-5 Tree & Graph/D_Masha_and_a_Beautiful_Tree.cpp
+./XPSC Super Zone/Week-5 Tree & Graph/E_The_Lakes.cpp
+./XPSC Super Zone/Week-5 Tree & Graph/F_Forever_Winter.cpp
+./XPSC Super Zone/Week-5 Tree & Graph/G_White_Black_Balanced_Subtrees.cpp
+./XPSC Super Zone/Week-5 Tree & Graph/Test.cpp
+./XPSC Super Zone/Week-6 Segment Tree
+./XPSC Super Zone/Week-6 Segment Tree/.cph
+./XPSC Super Zone/Week-6 Segment Tree/.cph/.A_Integer_Sequence_Dividing.cpp_024a8a4a10aa60477acc6ceba1dbcd19.prob
+./XPSC Super Zone/Week-6 Segment Tree/.cph/.A_Minimum_Integer.cpp_ad92bed88d6d6b036635cb301e292f06.prob
+./XPSC Super Zone/Week-6 Segment Tree/.cph/.A_Mishka_and_Contest.cpp_f65c33383d0b3f8a3448e24504493980.prob
+./XPSC Super Zone/Week-6 Segment Tree/.cph/.A_Roman_and_Browser.cpp_9e14792f3fa868a54249d300565ce16e.prob
+./XPSC Super Zone/Week-6 Segment Tree/.cph/.A_Sasha_and_Array_Coloring.cpp_96710b46024de17a91dd6cf073e2d5d7.prob
+./XPSC Super Zone/Week-6 Segment Tree/.cph/.A_Segment_Tree_for_the_Sum.cpp_4f6b0a68e62881bb1b2d81bbe4edb3ba.prob
+./XPSC Super Zone/Week-6 Segment Tree/.cph/.A_Segment_Tree_for_the_Sum.cpp_a9f132ef8e589bd0fa569220fad29629.prob
+./XPSC Super Zone/Week-6 Segment Tree/.cph/.B_Segment_Tree_for_the_Minimum.cpp_336e49cc5016f4911098a7d542ad45b2.prob
+./XPSC Super Zone/Week-6 Segment Tree/.cph/.Curious_Robin_Hood.cpp_e45f3c4a22cdc4948bccf3954b56934a.prob
+./XPSC Super Zone/Week-6 Segment Tree/.cph/.C_Number_of_Minimums_on_a_Segment.cpp_a1cbad256d274506a3b9787fe68141af.prob
+./XPSC Super Zone/Week-6 Segment Tree/.cph/.D_Social_Network.cpp_ae5896e9617fe6c18bad6b233fcfd988.prob
+./XPSC Super Zone/Week-6 Segment Tree/.cph/.D_Xenia_and_Bit_Operations.cpp_2062dc1b3f2356df8023a13b954a401c.prob
+./XPSC Super Zone/Week-6 Segment Tree/.cph/.E_Tracking_Segments.cpp_efc427d9658ab87667544cffc617c933.prob
+./XPSC Super Zone/Week-6 Segment Tree/.cph/.F_Range_Update_Point_Query.cpp_d7a2eb6715e369ed8a3dcfb78a821acd.prob
+./XPSC Super Zone/Week-6 Segment Tree/.cph/.G_Coprime_Segment.cpp_61f9343d8e59dfc50d63decdf84ecdaa.prob
+./XPSC Super Zone/Week-6 Segment Tree/.cph/.test.cpp_8699ca129aa8355dd4e4587fabdd2006.prob
+./XPSC Super Zone/Week-6 Segment Tree/A_Integer_Sequence_Dividing.cpp
+./XPSC Super Zone/Week-6 Segment Tree/A_Minimum_Integer.cpp
+./XPSC Super Zone/Week-6 Segment Tree/A_Mishka_and_Contest.cpp
+./XPSC Super Zone/Week-6 Segment Tree/A_Roman_and_Browser.cpp
+./XPSC Super Zone/Week-6 Segment Tree/A_Sasha_and_Array_Coloring.cpp
+./XPSC Super Zone/Week-6 Segment Tree/A_Segment_Tree_for_the_Sum.cpp
+./XPSC Super Zone/Week-6 Segment Tree/B_Segment_Tree_for_the_Minimum.cpp
+./XPSC Super Zone/Week-6 Segment Tree/Curious_Robin_Hood.cpp
+./XPSC Super Zone/Week-6 Segment Tree/C_Number_of_Minimums_on_a_Segment.cpp
+./XPSC Super Zone/Week-6 Segment Tree/D_Social_Network.cpp
+./XPSC Super Zone/Week-6 Segment Tree/D_Xenia_and_Bit_Operations.cpp
+./XPSC Super Zone/Week-6 Segment Tree/E_Tracking_Segments.cpp
+./XPSC Super Zone/Week-6 Segment Tree/F_Range_Update_Point_Query.cpp
+./XPSC Super Zone/Week-6 Segment Tree/G_Coprime_Segment.cpp
+./XPSC Super Zone/Week-6 Segment Tree/test.cpp
+./XPSC Super Zone/Week-7 Segment Tree lazy
+./XPSC Super Zone/Week-7 Segment Tree lazy/.cph
+./XPSC Super Zone/Week-7 Segment Tree lazy/.cph/.A_Addition_to_Segment.cpp_233a3273a981bcd0c03a185b72197a5d.prob
+./XPSC Super Zone/Week-7 Segment Tree lazy/.cph/.B_Applying_MAX_to_Segment.cpp_096631a729e47e3a49e9f713caed58cd.prob
+./XPSC Super Zone/Week-7 Segment Tree lazy/.cph/.B_Multiplication_and_Sum.cpp_5709f18d9ba831753d3ed9bfcd783de6.prob
+./XPSC Super Zone/Week-7 Segment Tree lazy/.cph/.C_Assignment_to_Segment.cpp_c963c880d0e09b2aac525f526b2d8a4a.prob
+./XPSC Super Zone/Week-7 Segment Tree lazy/.cph/.segment_tree.cpp_eb10bb601bca46febf35861b934045fb.prob
+./XPSC Super Zone/Week-7 Segment Tree lazy/.cph/.segment_tree_print.cpp_dbabb78d59baee293647d369b9410332.prob
+./XPSC Super Zone/Week-7 Segment Tree lazy/A_Addition_to_Segment.cpp
+./XPSC Super Zone/Week-7 Segment Tree lazy/B_Applying_MAX_to_Segment.cpp
+./XPSC Super Zone/Week-7 Segment Tree lazy/B_Multiplication_and_Sum.cpp
+./XPSC Super Zone/Week-7 Segment Tree lazy/C_Assignment_to_Segment.cpp
+./XPSC Super Zone/Week-7 Segment Tree lazy/segment_tree.cpp
+./XPSC Super Zone/Week-7 Segment Tree lazy/segment_tree_print.cpp
+./XPSC Super Zone/Week-8 Dynamic Programming
+./XPSC Super Zone/Week-8 Dynamic Programming/.cph
+./XPSC Super Zone/Week-8 Dynamic Programming/.cph/.fibo_bottom_up.cpp_03ea5797995c6d30210fffec612b3155.prob
+./XPSC Super Zone/Week-8 Dynamic Programming/.cph/.fibo_bottom_up_optimized.cpp_014638f2e6e89871624bbaa08d8555ee.prob
+./XPSC Super Zone/Week-8 Dynamic Programming/.cph/.fibo_without_dp.cpp_770d8074980bc573f56f46543a27512b.prob
+./XPSC Super Zone/Week-8 Dynamic Programming/.cph/.fibo_with_dp_memoization.cpp_eaea8318779e15d6a79b5e983e3c1e80.prob
+./XPSC Super Zone/Week-8 Dynamic Programming/.cph/.Frog_1.cpp_9211153c05437a13b847dac71796c3f4.prob
+./XPSC Super Zone/Week-8 Dynamic Programming/.cph/.Frog_1_Table.cpp_954a18ea7728c9aa4539fdc8700e42bd.prob
+./XPSC Super Zone/Week-8 Dynamic Programming/.cph/.test.cpp_e036c1aa12f3035d8febc9a7e283ffdf.prob
+./XPSC Super Zone/Week-8 Dynamic Programming/.cph/.Vacation.cpp_a24194cb22758c9cabd4c4c7e666fb67.prob
+./XPSC Super Zone/Week-8 Dynamic Programming/fibo_bottom_up.cpp
+./XPSC Super Zone/Week-8 Dynamic Programming/fibo_bottom_up_optimized.cpp
+./XPSC Super Zone/Week-8 Dynamic Programming/fibo_without_dp.cpp
+./XPSC Super Zone/Week-8 Dynamic Programming/fibo_with_dp_memoization.cpp
+./XPSC Super Zone/Week-8 Dynamic Programming/Frog_1.cpp
+./XPSC Super Zone/Week-8 Dynamic Programming/Frog_1_Table.cpp
+./XPSC Super Zone/Week-8 Dynamic Programming/test.cpp
+./XPSC Super Zone/Week-8 Dynamic Programming/Vacation.cpp
+./XPSC Super Zone/Week-8 Dynamic Programming/watermarked_img_10123520769282043063.jpg
+./XPSC Super Zone/Week-8 Dynamic Programming/watermarked_img_15294532056295755507.jpg
