@@ -1,0 +1,54 @@
+[data-bs-theme=dark] {
+  --accent: #00e5ff;
+  --bs-body-bg: #1a1a1a;
+  --bs-tertiary-bg: #222426;
+  --bs-border-color: #34373a;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+section { padding: 5rem 0; }
+a { color: var(--accent); text-decoration: none; }
+.text-accent { color: var(--accent); }
+.icon { width: 1.25em; height: 1.25em; fill: currentColor; vertical-align: -.2em; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+.btn-accent {
+  --bs-btn-font-weight: 700;
+  --bs-btn-color: #04252c;        --bs-btn-bg: var(--accent);   --bs-btn-border-color: var(--accent);
+  --bs-btn-hover-color: #04252c;  --bs-btn-hover-bg: #5cf0ff;   --bs-btn-hover-border-color: #5cf0ff;
+  --bs-btn-active-color: #04252c; --bs-btn-active-bg: #00c4d9;  --bs-btn-active-border-color: #00c4d9;
+}
+
+.navbar { background: rgba(26, 26, 26, .9); backdrop-filter: blur(12px); border-bottom: 1px solid var(--bs-border-color); }
+.navbar .nav-link { font-weight: 600; }
+.navbar .nav-link:hover, .navbar .nav-link.active { color: var(--accent); }
+.brand-mark {
+  display: grid; place-items: center; align-items: center; width: 44px; height: 44px; border-radius: 12px;
+  background: linear-gradient(135deg, var(--accent), #0077ff); color: #04252c; font-weight: 800; font-size: 1.4rem;
+}
+
+#home { display: flex; align-items: center; min-height: 100vh; padding-top: 7rem; }
+.hero-name { font-size: clamp(2.6rem, 7vw, 4.6rem); font-weight: 800; line-height: 1.1; text-transform: uppercase; color: var(--accent); }
+.hero-bio { max-width: 640px; }
+.hero-text, .photo-frame { animation: rise .8s ease both; }
+@keyframes rise { from { opacity: 0; transform: translateY(22px); } }
+.photo-frame { width: min(100%, 300px); aspect-ratio: 3 / 4; margin-inline: auto; overflow: hidden; border: 1px solid var(--bs-border-color); border-radius: 18px; }
+.photo-frame img { width: 100%; height: 100%; object-fit: cover; object-position: center 15%; }
+
+.social { display: flex; gap: .6rem; }
+.social a {
+  display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%;
+  border: 1px solid var(--bs-border-color); color: var(--bs-body-color); font-size: 1.2rem; transition: .25s;
+}
+.social a:hover { background: var(--accent); border-color: var(--accent); color: #04252c; }
+
+.carousel-item img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: #fff; }
+.badge { font-size: .85rem; }
+.form-control:focus { border-color: var(--accent); box-shadow: 0 0 0 .2rem rgba(0, 229, 255, .18); }
+
+@media (max-width: 991.98px) { #home { text-align: center; } }
+@media (max-width: 575.98px) { section { padding: 3.5rem 0; } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { animation: none !important; transition: none !important; }
+}
